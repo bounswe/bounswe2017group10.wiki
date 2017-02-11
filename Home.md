@@ -10,6 +10,8 @@ Welcome to the bounswe2017group10 wiki!
 
 * [Abdullah Emirhan Karagül](https://github.com/bounswe/bounswe2017group10/wiki/Abdullah-Emirhan-Karag%C3%BCl)
 
+* [Buse Ece Güldiken] (https://github.com/bounswe/bounswe2017group10/wiki/Buse-Ece-G%C3%BCldiken)
+
 ## Projects
 
 * [API Research](https://github.com/bounswe/bounswe2017group10/wiki/Api-Research)
