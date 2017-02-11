@@ -22,4 +22,33 @@ issues caused by multiple markers that are relatively close, when we zoomed out.
 ## Maps Embed API
 
 Embed API lets us embed a Google Map without writing a single line of Javascript code. This API makes use of
-[iframes](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe).
+[iframes](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe), with provided map options via
+[query parameters](https://en.wikipedia.org/wiki/Query_string) of the url in `src` attribute of the iframe.
+
+There are several map modes while embedding a Google Map:
+
+##### Place Mode
+
+This mode displays a single place, illustrated with a marker on the map. We provide place information via `q`
+parameter while writing our query parameters in the `src` attribute of the iframe.
+
+##### Directions Mode
+
+This mode illustrates a path between 2 or more points, and can also give information about distance and travel time.
+We provide `origin` and `destination` information as query parameters, as well as an optional `avoid` parameter.
+With making use of `avoid` parameter, we can avoid tolls, highways and/or ferries on our path.
+
+##### Search Mode
+
+This mode simply displays places of a search result. It's suggested to type search query as we would type it
+in a Google search.
+
+##### View Mode
+
+This is the raw viewing mode without any marker or paths, to which we can provide options such as `center`,
+`zoom` and `maptype`. These parameters are self-explatory.
+
+##### Street View Mode
+
+This mode allows you to embed Google Street View to your website with an iframe. We provide a `location` and other
+adjustment parameters, and we've got a Google Street View for that location!
