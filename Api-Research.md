@@ -4,9 +4,11 @@ An API(_Application Programming Interface_) is the set of tools that are used to
 
 For example; If we are willing to write a program that will use the traffic information in some spesific region, we can do it with or without an API.
 
-Without the API we can get informarion from a site or software that provides information about traffic and parse the information by our own program to use the data we need.
+Without the API we can get informarion from a site or software that provides information about traffic and parse the information by our own program to use the data we need. 
 
-If there exists an API of the site or software, then we can use their API in our software to get packed and meaningful data with necessary tags from the other software. So it's way easier to do stuff using API's, without re-implementing what has been already implemented and working.
+If there exists an API of the site or software, then we can use their API in our software to get packed and meaningful data with necessary tags from the other software. So it's way easier to do stuff using API's, without re-implementing what has been already implemented and working. 
+
+
 
 ***
 
