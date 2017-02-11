@@ -8,6 +8,8 @@ Welcome to the bounswe2017group10 wiki!
 
 * [Aykut Bozkurt](https://github.com/bounswe/bounswe2017group10/wiki/Aykut-Bozkurt)
 
+* [Abdullah Emirhan Karagül](https://github.com/bounswe/bounswe2017group10/wiki/Abdullah-Emirhan-Karag%C3%BCl)
+
 ## Projects
 
 * [API Research](https://github.com/bounswe/bounswe2017group10/wiki/Api-Research)
