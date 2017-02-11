@@ -6,6 +6,8 @@ Welcome to the bounswe2017group10 wiki!
 
 * [Yiğit Özkavcı](https://github.com/bounswe/bounswe2017group10/wiki/Yi%C4%9Fit-%C3%96zkavc%C4%B1)
 
+* [Aykut Bozkurt](https://github.com/bounswe/bounswe2017group10/wiki/Aykut-Bozkurt)
+
 ## Projects
 
 * [API Research](https://github.com/bounswe/bounswe2017group10/wiki/Api-Research)
