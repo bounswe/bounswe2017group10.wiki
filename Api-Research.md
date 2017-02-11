@@ -6,8 +6,7 @@ An API(_Application Programming Interface_) is the set of tools that are used to
 
 >Without the API we can get informarion from a site or software that provides information about traffic and parse the information by our own program to use the data we need. 
 
-If there exists an API of the site or software, then we can use their API in our software to get packed and meaningful data with necessary tags from the other software. So it's way easier to do stuff using API's, without re-implementing what has been already implemented and working. 
-
+If there exists an API of the site or software, then we can use their API in our software to get packed and meaningful data with necessary tags from the other software. So it's way easier to do stuff using API's, without re-implementing what has been already implemented and working.
 
 
 ***
@@ -21,4 +20,6 @@ We selected Google Maps API for our research. Here is a list of different sectio
 * [Google Maps Web API](https://github.com/bounswe/bounswe2017group10/wiki/Google-Maps-Web-Api)
 
 * [Google Maps Web Services API](https://github.com/bounswe/bounswe2017group10/wiki/Google-Maps-Web-Services-Api)
+
+![Maps](https://cdn.instructables.com/FL6/D3UC/IDCXFDAX/FL6D3UCIDCXFDAX.MEDIUM.jpg)
 ***
