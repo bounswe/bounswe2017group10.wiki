@@ -6,4 +6,4 @@
 
 ## Projects
 
-* [Api Research](https://github.com/bounswe/bounswe2017group10/wiki/Api-Research)
+* [API Research](https://github.com/bounswe/bounswe2017group10/wiki/Api-Research)
