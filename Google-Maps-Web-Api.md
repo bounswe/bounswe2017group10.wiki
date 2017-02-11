@@ -52,3 +52,9 @@ This is the raw viewing mode without any marker or paths, to which we can provid
 
 This mode allows you to embed Google Street View to your website with an iframe. We provide a `location` and other
 adjustment parameters, and we've got a Google Street View for that location!
+
+## Street View Image API
+
+With this Api, we can embed a **Street View Image** without needing the use of javascript. "Image" part is important
+since the embedded view is static (ie. not interactive). We can provide necessary information of the street view, and
+we get an image back as a response to our embedded iframe.
