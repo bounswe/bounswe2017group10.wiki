@@ -1,6 +1,8 @@
 ## Introduction
 
-An API(Application Programming Interface) is the set of tools that are used to communicate between software programs. It utilizes different kind of softwares to get meaningful information about some query or interaction. 
+An API(_Application Programming Interface_) is the set of tools that are used to communicate between software programs. It utilizes different kind of softwares to get meaningful information about some query or interaction. 
+
+***
 
 For example; If we are willing to write a program that will use the traffic information in some spesific region, we can do it with or without an API.
 
@@ -17,3 +19,4 @@ We selected Google Maps API for our research. Here is a list of different sectio
 * [Google Maps Web API](https://github.com/bounswe/bounswe2017group10/wiki/Google-Maps-Web-Api)
 
 * [Google Maps Web Services API](https://github.com/bounswe/bounswe2017group10/wiki/Google-Maps-Web-Services-Api)
+***
