@@ -16,4 +16,4 @@ Welcome to the bounswe2017group10 wiki!
 
 ## Group Meetings
 
-* [Meeting 1]()
+* [Meeting 1](https://github.com/bounswe/bounswe2017group10/wiki/Meeting-1)
