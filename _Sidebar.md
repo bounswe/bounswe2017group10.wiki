@@ -11,3 +11,5 @@
 ## Projects
 
 * [API Research](https://github.com/bounswe/bounswe2017group10/wiki/Api-Research)
+
+## Group Meetings
