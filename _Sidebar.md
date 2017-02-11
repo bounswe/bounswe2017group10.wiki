@@ -6,6 +6,8 @@
 
 * [Aykut Bozkurt](https://github.com/bounswe/bounswe2017group10/wiki/Aykut-Bozkurt)
 
+* [Buse Ece Güldiken] (https://github.com/bounswe/bounswe2017group10/wiki/Buse-Ece-G%C3%BCldiken)
+
 ## Projects
 
 * [API Research](https://github.com/bounswe/bounswe2017group10/wiki/Api-Research)
