@@ -58,3 +58,14 @@ adjustment parameters, and we've got a Google Street View for that location!
 With this Api, we can embed a **Street View Image** without needing the use of javascript. "Image" part is important
 since the embedded view is static (ie. not interactive). We can provide necessary information of the street view, and
 we get an image back as a response to our embedded iframe.
+
+## Static Maps API
+
+This Api lets you get an image of a spesific view of map based on parameters you provide through the `src` field
+of the iframe you are loading map on. This Api also does not require any javascript code to work. You can
+provide these parameters to conceptualise the map:
+
+`center`, `zoom`, `size`, `scale`, `format`, `maptype`, `language`, `region`, `markers`, `path`, `visible`,
+`style`, `key` and `signature`. Since these parameters are self-explatory, there is no need to illustrate each
+one of them. If you wish, they are already documented
+[here](https://developers.google.com/maps/documentation/static-maps/intro#URL_Parameters).
