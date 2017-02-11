@@ -1,3 +1,5 @@
+## Introduction
+
 An API(Application Programming Interface) is the set of tools that are used to communicate between software programs. It utilizes different kind of softwares to get meaningful information about some query or interaction. 
 
 For example; If we are willing to write a program that will use the traffic information in some spesific region, we can do it with or without an API.
