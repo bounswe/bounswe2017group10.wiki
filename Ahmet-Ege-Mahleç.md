@@ -4,10 +4,14 @@ My name is Ahmet Ege Mahleç. I am working in Arçelik Electronic Plant as Speci
 
 ## Programming Skills
 
-Languages             : C/C++, Java
-APIs & Frameworks     : OPENCV, OPENCL, CUDA, DirectFB, Qt
-Tools                 : Git, SVN, CMAKE, Makefile, Matlab
-Platform              : Linux, Windows, Android
+### Languages
+C/C++, Java
+### APIs & Frameworks
+OPENCV, OPENCL, CUDA, DirectFB, Qt
+### Tools
+Git, SVN, CMAKE, Makefile, Matlab
+### Platform
+Linux, Windows, Android
 
 ## Contact
 
