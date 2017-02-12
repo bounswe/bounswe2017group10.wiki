@@ -8,6 +8,8 @@
 
 * [Buse Ece Güldiken] (https://github.com/bounswe/bounswe2017group10/wiki/Buse-Ece-G%C3%BCldiken)
 
+* [Ahmet Ege Mahleç] (https://github.com/bounswe/bounswe2017group10/wiki/Ahmet-Ege-Mahle%C3%A7)
+
 ## Projects
 
 * [API Research](https://github.com/bounswe/bounswe2017group10/wiki/Api-Research)
