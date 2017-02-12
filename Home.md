@@ -12,6 +12,8 @@ Welcome to the bounswe2017group10 wiki!
 
 * [Buse Ece Güldiken] (https://github.com/bounswe/bounswe2017group10/wiki/Buse-Ece-G%C3%BCldiken)
 
+* [Eray Sezgin](https://github.com/bounswe/bounswe2017group10/wiki/Eray-Sezgin)
+
 ## Projects
 
 * [API Research](https://github.com/bounswe/bounswe2017group10/wiki/Api-Research)
