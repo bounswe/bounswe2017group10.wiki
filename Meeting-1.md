@@ -25,6 +25,7 @@ New Hall Çatı, February 10th 16:00-17:30
 * **Distribute tasks in the group**
   * Introduction: Emirhan 
   *   Android API: Eray, Ege 
+  *   iOS API: Ali Kaan
   *   Web API: Yiğit, Okay 
   *   Web Service API: Ramazan, Aykut, Buse 
 * **Decide on the next meeting date**
