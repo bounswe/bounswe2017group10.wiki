@@ -59,11 +59,15 @@ Add your API key to your app manifest as shown in the following code sample, rep
              android:value="YOUR_API_KEY"/>  
     </application>`
  
+As a developer, we need to keep in mind that although usage of the Google Places API for Android is free and unlimited for all apps, it may fail if the app exceeds the 1000 requests and 150.000 request per day. For more information, please visit Reference 5.
+
+
+
 # References
 1. https://developers.google.com/places/android-api/start
 2. https://developers.google.com/maps/showcase/
 3. https://developers.google.com/android/guides/setup
 4. https://developers.google.com/places/android-api/signup
-
+5. https://developers.google.com/places/android-api/usage
 
 
