@@ -12,6 +12,8 @@
 
 * [Abdullah Emirhan Karagül] (https://github.com/bounswe/bounswe2017group10/wiki/Abdullah-Emirhan-Karag%C3%BCl)
 
+* [Okay Demir] (https://github.com/bounswe/bounswe2017group10/wiki/Okay-Demir)
+
 ## Projects
 
 * [API Research](https://github.com/bounswe/bounswe2017group10/wiki/Api-Research)
