@@ -16,6 +16,8 @@ Welcome to the bounswe2017group10 wiki!
 
 * [Okay Demir] (https://github.com/bounswe/bounswe2017group10/wiki/Okay-Demir)
 
+* [Ahmet Ege Mahleç](https://github.com/bounswe/bounswe2017group10/wiki/Ahmet-Ege-Mahle%C3%A7)
+
 ## Projects
 
 * [API Research](https://github.com/bounswe/bounswe2017group10/wiki/Api-Research)
