@@ -81,3 +81,267 @@
     }, callback);
 
 * You can visit https://developers.google.com/maps/documentation/javascript/distancematrix for a detailed documentation.
+
+ ##Elevation API
+
+Elevation API returns a response in JSON format after making a request with special API key.
+
+Here is a sample of how the response looks like:
+
+<pre><code>
+{
+   "results" : [
+      {
+         "elevation" : 1608.637939453125,
+         "location" : {
+            "lat" : 39.73915360,
+            "lng" : -104.98470340
+         },
+         "resolution" : 4.771975994110107
+      }
+   ],
+   "status" : "OK"
+}
+</code></pre>
+This API is also available for Java client, Python client and Nodejs client.
+
+##Geocoding API
+
+<b>Geocoding</b> enables us to convert location addresses into geographic coordinates(longitude, latitude, etc...), which we can use the coordinates as markers then.
+
+<b>Reverse geocoding</b> is exactly the reverse operation of geocoding, that is, it converts geographical coordinates into human-readable addresses. Place IDs uniquely identify a place in the Google Places database and on Google Maps. The Google Maps Geocoding API's reverse geocoding service also lets you find the address for a given place ID.
+
+Below is an example of how geocoding response looks like in JSON format:
+
+<code><pre>
+{
+   "results" : [
+      {
+         "address_components" : [
+            {
+               "long_name" : "1600",
+               "short_name" : "1600",
+               "types" : [ "street_number" ]
+            },
+            {
+               "long_name" : "Amphitheatre Pkwy",
+               "short_name" : "Amphitheatre Pkwy",
+               "types" : [ "route" ]
+            },
+            {
+               "long_name" : "Mountain View",
+               "short_name" : "Mountain View",
+               "types" : [ "locality", "political" ]
+            },
+            {
+               "long_name" : "Santa Clara County",
+               "short_name" : "Santa Clara County",
+               "types" : [ "administrative_area_level_2", "political" ]
+            },
+            {
+               "long_name" : "California",
+               "short_name" : "CA",
+               "types" : [ "administrative_area_level_1", "political" ]
+            },
+            {
+               "long_name" : "United States",
+               "short_name" : "US",
+               "types" : [ "country", "political" ]
+            },
+            {
+               "long_name" : "94043",
+               "short_name" : "94043",
+               "types" : [ "postal_code" ]
+            }
+         ],
+         "formatted_address" : "1600 Amphitheatre Parkway, Mountain View, CA 94043, USA",
+         "geometry" : {
+            "location" : {
+               "lat" : 37.4224764,
+               "lng" : -122.0842499
+            },
+            "location_type" : "ROOFTOP",
+            "viewport" : {
+               "northeast" : {
+                  "lat" : 37.4238253802915,
+                  "lng" : -122.0829009197085
+               },
+               "southwest" : {
+                  "lat" : 37.4211274197085,
+                  "lng" : -122.0855988802915
+               }
+            }
+         },
+         "place_id" : "ChIJ2eUgeAK6j4ARbn5u_wAGqWA",
+         "types" : [ "street_address" ]
+      }
+   ],
+   "status" : "OK"
+}
+</code></pre>
+
+Below is an example of how geocoding response looks like in JSON format:
+
+<code><pre>
+{
+   "results" : [
+      {
+         "address_components" : [
+            {
+               "long_name" : "277",
+               "short_name" : "277",
+               "types" : [ "street_number" ]
+            },
+            {
+               "long_name" : "Bedford Avenue",
+               "short_name" : "Bedford Ave",
+               "types" : [ "route" ]
+            },
+            {
+               "long_name" : "Williamsburg",
+               "short_name" : "Williamsburg",
+               "types" : [ "neighborhood", "political" ]
+            },
+            {
+               "long_name" : "Brooklyn",
+               "short_name" : "Brooklyn",
+               "types" : [ "sublocality", "political" ]
+            },
+            {
+               "long_name" : "Kings",
+               "short_name" : "Kings",
+               "types" : [ "administrative_area_level_2", "political" ]
+            },
+            {
+               "long_name" : "New York",
+               "short_name" : "NY",
+               "types" : [ "administrative_area_level_1", "political" ]
+            },
+            {
+               "long_name" : "United States",
+               "short_name" : "US",
+               "types" : [ "country", "political" ]
+            },
+            {
+               "long_name" : "11211",
+               "short_name" : "11211",
+               "types" : [ "postal_code" ]
+            }
+         ],
+         "formatted_address" : "277 Bedford Avenue, Brooklyn, NY 11211, USA",
+         "geometry" : {
+            "location" : {
+               "lat" : 40.714232,
+               "lng" : -73.9612889
+            },
+            "location_type" : "ROOFTOP",
+            "viewport" : {
+               "northeast" : {
+                  "lat" : 40.7155809802915,
+                  "lng" : -73.9599399197085
+               },
+               "southwest" : {
+                  "lat" : 40.7128830197085,
+                  "lng" : -73.96263788029151
+               }
+            }
+         },
+         "place_id" : "ChIJd8BlQ2BZwokRAFUEcm_qrcA",
+         "types" : [ "street_address" ]
+      }
+   ],
+   "status" : "OK"
+}
+</code></pre>
+
+##Geolocation API 
+
+After making a request to server, we get a response which contains location and accuracy radius data based on 
+which cell towers and WiFi nodes can be detected by movile client. Both request and response are in JSON format.
+
+<h3>Request body</h3>
+
+The request body must be formatted as JSON. The following fields are supported, and all fields are optional:
+
+homeMobileCountryCode: The mobile country code (MCC) for the device's home network.
+homeMobileNetworkCode: The mobile network code (MNC) for the device's home network.
+radioType: The mobile radio type. Supported values are lte, gsm, cdma, and wcdma. While this field is optional, it should be included if a value is available, for more accurate results.
+carrier: The carrier name.
+considerIp: Specifies whether to fall back to IP geolocation if wifi and cell tower signals are not available. Note that the IP address in the request header may not be the IP of the device. Defaults to true. Set considerIp to false to disable fall back.
+cellTowers: An array of cell tower objects. See the Cell Tower Objects section below.
+wifiAccessPoints: An array of WiFi access point objects. See the WiFi Access Point Objects section below.
+
+<code><pre>
+{
+  "homeMobileCountryCode": 310,
+  "homeMobileNetworkCode": 410,
+  "radioType": "gsm",
+  "carrier": "Vodafone",
+  "considerIp": "true",
+  "cellTowers": [
+    {
+      "cellId": 42,
+      "locationAreaCode": 415,
+      "mobileCountryCode": 310,
+      "mobileNetworkCode": 410,
+      "age": 0,
+      "signalStrength": -60,
+      "timingAdvance": 15
+    }
+  ],
+  "wifiAccessPoints": [
+    {
+     "macAddress": "00:25:9c:cf:1c:ac",
+     "signalStrength": -43,
+     "age": 0,
+     "channel": 11,
+     "signalToNoiseRatio": 0
+    }
+  ]
+}
+</code></pre>
+
+<h3>Geolocation responses</h3>
+
+A successful geolocation request will return a JSON-formatted response defining a location and radius.
+
+location: The user’s estimated latitude and longitude, in degrees. Contains one lat and one lng subfield.
+accuracy: The accuracy of the estimated location, in meters. This represents the radius of a circle around the given location.
+
+<code><pre>
+{
+  "location": {
+    "lat": 51.0,
+    "lng": -0.1
+  },
+  "accuracy": 1200.4
+}
+</code></pre>
+
+<h3>Errors</h3>
+
+In the case of an error, a standard format error response body will be returned and the HTTP status code will be set to an error status.
+
+The response contains an object with a single error object with the following keys:
+
+code: This is the same as the HTTP status of the response.
+message: A short description of the error.
+errors: A list of errors which occurred. Each error contains an identifier for the type of error (the reason) and a short description (the message).
+For example, sending invalid JSON will return the following error:
+
+<code><pre>
+{
+ "error": {
+  "errors": [
+   {
+    "domain": "global",
+    "reason": "parseError",
+    "message": "Parse Error",
+   }
+  ],
+  "code": 400,
+  "message": "Parse Error"
+ }
+}
+</code></pre>
+
