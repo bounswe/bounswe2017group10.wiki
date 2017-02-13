@@ -10,6 +10,8 @@
 
 * [Ahmet Ege Mahleç] (https://github.com/bounswe/bounswe2017group10/wiki/Ahmet-Ege-Mahle%C3%A7)
 
+* [Abdullah Emirhan Karagül] (https://github.com/bounswe/bounswe2017group10/wiki/Abdullah-Emirhan-Karag%C3%BCl)
+
 ## Projects
 
 * [API Research](https://github.com/bounswe/bounswe2017group10/wiki/Api-Research)
