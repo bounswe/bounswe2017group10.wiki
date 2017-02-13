@@ -14,6 +14,8 @@
 
 * [Okay Demir] (https://github.com/bounswe/bounswe2017group10/wiki/Okay-Demir)
 
+* [Ali Kaan Gündüz] (https://github.com/bounswe/bounswe2017group10/wiki/Ali-Kaan-G%C3%BCnd%C3%BCz)
+
 ## Projects
 
 * [API Research](https://github.com/bounswe/bounswe2017group10/wiki/Api-Research)
