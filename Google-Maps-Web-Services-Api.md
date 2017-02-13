@@ -345,3 +345,58 @@ For example, sending invalid JSON will return the following error:
 }
 </code></pre>
 
+## The Google Places API
+
+The Google Places API Web Service is a service that returns information about places — defined within this API as establishments, geographic locations, or prominent points of interest — using HTTP requests.
+
+6 place requests are available:
+
+ *   **Place Searches** return a list of places based on a user's location or search string.
+ *   **Place Details** requests return more detailed information about a specific Place, including user reviews.
+ *   **Place Add** allow you to supplement the data in Google's Places database with data from your application.
+ *   **Place Photos** gives you access to the millions of Place related photos stored in Google's Place database.
+ *   **Place Autocomplete** can be used to automatically fill in the name and/or address of a place as you type.
+ *   **Query Autocomplete** can be used to provide a query prediction service for text-based geographic searches, by returning suggested queries as you type.
+
+Each of the services is accessed as an HTTP request, and returns either an JSON or XML response. All requests to a Places service must use the https:// protocol, and include an API key.
+
+## Google Maps Roads API
+
+The Google Maps Roads API identifies the roads a vehicle was traveling along and provides additional metadata about those roads.
+
+The Google Maps Roads API allows you to map GPS coordinates to the geometry of the road, and to determine the speed limit along those road segments.
+
+This api exposes 3 services:
+* **Snap to roads** This service returns the best-fit road geometry for a given set of GPS coordinates. 
+* **Nearest roads** This service returns individual road segments for a given set of GPS coordinates.
+* **Speed limits** This service returns the posted speed limit for a road segment. 
+
+## The Google Maps Time Zone API
+
+The Google Maps Time Zone API provides time offset data for locations on the surface of the earth. You request the time zone information for a specific latitude/longitude pair and date. The API returns the name of that time zone, the time offset from UTC, and the daylight savings offset.
+
+
+
+Getting Started
+
+The Google Maps Time Zone API provides time offset data for locations on the surface of the earth. You request the time zone information for a specific latitude/longitude pair and date. The API returns the name of that time zone, the time offset from UTC, and the daylight savings offset.
+Sample request and response
+
+You access the Google Maps Time Zone API through an HTTPS interface, with requests constructed as a URL string, using latitude/longitude coordinates to specify the location, a timestamp to specify the date, and your API key.
+
+The following example requests the time zone data for Washington, DC, USA, on March 15, 2016, in JSON format:
+
+``https://maps.googleapis.com/maps/api/timezone/json?location=38.908133,-77.047119&timestamp=1458000000&key=YOUR_API_KEY``
+
+You can test this by entering the URL into your web browser. The response includes the time zone data for the specified location and date 
+
+Below is a sample response, in JSON:
+<code><pre>
+{
+   "dstOffset" : 3600,
+   "rawOffset" : -18000,
+   "status" : "OK",
+   "timeZoneId" : "America/New_York",
+   "timeZoneName" : "Eastern Daylight Time"
+}
+</code></pre>
