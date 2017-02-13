@@ -48,6 +48,14 @@ For more information please check Reference 3.
 
 **3. Add the key to your app by adding an element to your app manifest.**  
 
+Add your API key to your app manifest as shown in the following code sample, replacing YOUR_API_KEY with your own API key:
+
+<application>
+  ...
+  <meta-data
+      android:name="com.google.android.geo.API_KEY"
+      android:value="YOUR_API_KEY"/>
+</application>
 
 
 
