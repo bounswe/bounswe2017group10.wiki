@@ -14,6 +14,8 @@ Welcome to the bounswe2017group10 wiki!
 
 * [Eray Sezgin](https://github.com/bounswe/bounswe2017group10/wiki/Eray-Sezgin)
 
+* [Okay Demir] (https://github.com/bounswe/bounswe2017group10/wiki/Okay-Demir)
+
 ## Projects
 
 * [API Research](https://github.com/bounswe/bounswe2017group10/wiki/Api-Research)
