@@ -375,13 +375,6 @@ This api exposes 3 services:
 
 The Google Maps Time Zone API provides time offset data for locations on the surface of the earth. You request the time zone information for a specific latitude/longitude pair and date. The API returns the name of that time zone, the time offset from UTC, and the daylight savings offset.
 
-
-
-Getting Started
-
-The Google Maps Time Zone API provides time offset data for locations on the surface of the earth. You request the time zone information for a specific latitude/longitude pair and date. The API returns the name of that time zone, the time offset from UTC, and the daylight savings offset.
-Sample request and response
-
 You access the Google Maps Time Zone API through an HTTPS interface, with requests constructed as a URL string, using latitude/longitude coordinates to specify the location, a timestamp to specify the date, and your API key.
 
 The following example requests the time zone data for Washington, DC, USA, on March 15, 2016, in JSON format:
