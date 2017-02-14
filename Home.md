@@ -8,15 +8,17 @@ Welcome to the bounswe2017group10 wiki!
 
 * [Aykut Bozkurt](https://github.com/bounswe/bounswe2017group10/wiki/Aykut-Bozkurt)
 
-* [Abdullah Emirhan Karagül](https://github.com/bounswe/bounswe2017group10/wiki/Abdullah-Emirhan-Karag%C3%BCl)
-
 * [Buse Ece Güldiken] (https://github.com/bounswe/bounswe2017group10/wiki/Buse-Ece-G%C3%BCldiken)
 
-* [Eray Sezgin](https://github.com/bounswe/bounswe2017group10/wiki/Eray-Sezgin)
+* [Ahmet Ege Mahleç](https://github.com/bounswe/bounswe2017group10/wiki/Ahmet-Ege-Mahle%C3%A7)
+
+* [Abdullah Emirhan Karagül](https://github.com/bounswe/bounswe2017group10/wiki/Abdullah-Emirhan-Karag%C3%BCl)
 
 * [Okay Demir] (https://github.com/bounswe/bounswe2017group10/wiki/Okay-Demir)
 
-* [Ahmet Ege Mahleç](https://github.com/bounswe/bounswe2017group10/wiki/Ahmet-Ege-Mahle%C3%A7)
+* [Eray Sezgin](https://github.com/bounswe/bounswe2017group10/wiki/Eray-Sezgin)
+
+* [Ali Kaan Gündüz](https://github.com/bounswe/bounswe2017group10/wiki/Ali-Kaan-G%C3%BCnd%C3%BCz)
 
 ## Projects
 
