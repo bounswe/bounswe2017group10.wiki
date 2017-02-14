@@ -74,7 +74,7 @@ one of them. If you wish, they are already documented
 
 This library gives us bindings of some bindings for useful methods that we can use to utilise Google Maps API within our Javascript codebase. We can use this library to search for or retrieve details of some place dynamically within our web application.
 
-##### Place Searches
+### Place Searches
 
 We have 4 kinds of searches that we can perform in this category:
 
