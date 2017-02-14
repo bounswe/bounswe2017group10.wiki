@@ -69,3 +69,19 @@ provide these parameters to conceptualise the map:
 `style`, `key` and `signature`. Since these parameters are self-explatory, there is no need to illustrate each
 one of them. If you wish, they are already documented
 [here](https://developers.google.com/maps/documentation/static-maps/intro#URL_Parameters).
+
+## Places Library
+
+This library gives us bindings of some bindings for useful methods that we can use to utilise Google Maps API within our Javascript codebase. We can use this library to search for or retrieve details of some place dynamically within our web application.
+
+##### Place Searches
+
+We have 4 kinds of searches that we can perform in this category:
+
+* **Nearby Search**: You provide a keyword or type, and it responds with a list of nearby places based on client user's current location and query you provided.
+
+* **Text Search**: You provide a text, as you would do to perform a Google search, and it retrieves a list of places based on relevant results.
+
+* **Radar Search**: As you might guess, it searches given keyword or types in a radius that you also provide when making your request.
+
+* **Place Details**: Once you got the list of places by making use of any methods mentioned above, it's expected that you would want detailed information about that place. Why? For the sake of optimisation, list resources often prefer not to give all the detailed information about nodes in a list, but rather they include their summary. 
