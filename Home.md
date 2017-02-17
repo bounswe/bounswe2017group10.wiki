@@ -23,6 +23,7 @@ Welcome to the bounswe2017group10 wiki!
 ## Projects
 
 * [API Research](https://github.com/bounswe/bounswe2017group10/wiki/Api-Research)
+* [Cultural Heritage](https://github.com/bounswe/bounswe2017group10/wiki/Cultural-Heritage)
 
 ## Group Meetings
 
