@@ -2,7 +2,7 @@
 
 * **1.** Functional Requirements
   * **1.1.** User
-    * **1.1.1.** Unregistered users can view everything that is publicly available (see permissions).
+    * **1.1.1.** Unregistered users can view everything that is publicly available (see 1.3).
     * **1.1.2.** Registered Users: can add cultural heritage item entries (see 1.2), view, edit.
       * **1.1.2.1.** Regular registered user can only see publicly available items.
       * **1.1.2.2.** Superusers can see all the items.
