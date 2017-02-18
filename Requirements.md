@@ -35,8 +35,9 @@
       * **2.2.2.3.** [SQLi](https://www.owasp.org/index.php/SQL_Injection) shall be prevented for both web application(see 2.1.2) and web services(see 2.2.4)
     * **2.2.3.** Annotations (to be filled)
     * **2.2.4.** Web Service
-      * **2.2.4.1.** Web services should serve data via endpoints in JSON format
-      * **2.2.4.1.** [jsonapi spec](http://jsonapi.org/) should be used for standardisation of response bodies
+      * **2.2.4.1.** Web services shall serve data via endpoints in JSON format
+      * **2.2.4.2.** REST best practices shall be used while serving JSON.
+      * **2.2.4.3.** [jsonapi spec](http://jsonapi.org/) shall be used for standardisation of response bodies
     * **2.2.5.** Back-End Application
       * **2.2.5.1.** Application should be written in Ruby, with Ruby on Rails framework
       * **2.2.5.1.** Application should serve json via [json-api adapter of ActiveModelSerializers](https://github.com/rails-api/active_model_serializers#high-level-behavior)
