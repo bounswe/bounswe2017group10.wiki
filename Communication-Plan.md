@@ -14,11 +14,12 @@
   
 | Audience      | Purpose       | Channel  | Where    | Frequency   
 |:-------------:| ------------- | ----- |:---:| ---
-| Customers + Team      | right-aligned | Piazza |  Web    |
-| Team      | centered      |   Whatsapp | Mobile and Web |
-| Team | are neat      |   Github | Web   |
-| Team | are neat      |   Doodle | Web    |
-| Team | are neat      |   Skype |  Desktop and Mobile   |
-| Team | are neat      |   Drive |  Mobile and Web   |
+| Customers + Team      | Q&A for the customer | Piazza |  Web    |
+| Team      | centered      |   Whatsapp | Mobile and Web | All the time
+| Team | Internal team communication  |   Slack | Web and Mobile    | All the time
+| Team | Project Management     |   Github | Web   |
+| Team | Scheduling      |   Doodle | Web    |
+| Team | Non face to face meetings   |   Skype |  Desktop and Mobile   |
+| Team | Synchronizing documents while brainstorming   |   Drive |  Mobile and Web   |
 | Team | are neat      |  Meeting | NH Çatı and   Cmpe Lounge    | Weekly
 | Customers + Team | are neat      |  |    Boğaziçi University    |
