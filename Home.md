@@ -18,7 +18,7 @@ Welcome to the bounswe2017group10 wiki!
 
 * [Eray Sezgin](https://github.com/bounswe/bounswe2017group10/wiki/Eray-Sezgin)
 
-* [Ali Kaan Gündüz (Communicator](https://github.com/bounswe/bounswe2017group10/wiki/Ali-Kaan-G%C3%BCnd%C3%BCz)
+* [Ali Kaan Gündüz (Communicator)](https://github.com/bounswe/bounswe2017group10/wiki/Ali-Kaan-G%C3%BCnd%C3%BCz)
 
 ## Group Meetings
 
