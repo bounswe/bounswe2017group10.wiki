@@ -13,13 +13,13 @@
 # Communication Channels
   
 | Audience      | Purpose       | Channel  | Where    | Frequency   
-|:-------------:| ------------- | ----- |:---:| ---
-| Customers + Team      | Q&A for the customer | Piazza |  Web    |
-| Team      | centered      |   Whatsapp | Mobile and Web | All the time
+|:-------------:|:-------------:| ----- |:---:| ---
+| Customers + Team      | Q&A for the customer | Piazza |  Web    | Whenever there is a question
+| Team      | centered      |   Whatsapp | Mobile and Web | When Slack is not necessary
 | Team | Internal team communication  |   Slack | Web and Mobile    | All the time
-| Team | Project Management     |   Github | Web   |
-| Team | Scheduling      |   Doodle | Web    |
-| Team | Non face to face meetings   |   Skype |  Desktop and Mobile   |
-| Team | Synchronizing documents while brainstorming   |   Drive |  Mobile and Web   |
-| Team | are neat      |  Meeting | NH Çatı and   Cmpe Lounge    | Weekly
-| Customers + Team | are neat      |  |    Boğaziçi University    |
+| Team | Project Management     |   Github | Web   | All the time
+| Team | Scheduling      |   Doodle | Web    | Before scheduling meetings
+| Team | Non face to face meetings   |   Skype |  Desktop and Mobile   | When additional meetings are required
+| Team | Synchronizing documents while brainstorming   |   Drive |  Mobile and Web   | During Meetings and when document sync is needed
+| Team | To discuss about project milestones and agenda     |  Meeting | NH Çatı and   Cmpe Lounge    | Weekly
+| Customers + Team | To demonstrate and talk about customers expectations      | ss |    Boğaziçi University    | When Required
