@@ -22,4 +22,4 @@
 | Team | Non face to face meetings   |   Skype |  Desktop and Mobile   | When additional meetings are required
 | Team | Synchronizing documents while brainstorming   |   Drive |  Mobile and Web   | During Meetings and when document sync is needed
 | Team | To discuss about project milestones and agenda     |  Meeting | NH Çatı and   Cmpe Lounge    | Weekly
-| Customers + Team | To demonstrate and talk about customers expectations      | ss |    Boğaziçi University    | When Required
+| Customers + Team | To demonstrate and talk about customers expectations      | Meeting |    Boğaziçi University    | When Required
