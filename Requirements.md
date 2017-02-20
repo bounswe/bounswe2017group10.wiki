@@ -26,7 +26,10 @@
         * **2.1.1.1.** Google Maps Geolocation JavaScript API shall be used to retrieve users and items location. [Geolocation](https://developers.google.com/maps/documentation/javascript/geolocation)
         * **2.1.1.2.** Necessary data should be retrieved from web-service as JSON (see 2.2.5.2). 
         * **2.1.1.3.** Facebook Login should be available for users, and necessary information should be retrieved from facebook [Facebook Login Android](https://developers.facebook.com/docs/facebook-login/android)
-    * **2.1.2.** Web Application (to be filled)
+    * **2.1.2.** Web Application 
+        * **2.1.2.1.** Google Maps Geolocation JavaScript API shall be used to retrieve users and items location. [Geolocation](https://developers.google.com/maps/documentation/javascript/geolocation)
+        * **2.1.2.2.** Necessary data should be retrieved from web-service as JSON (see 2.2.5.2). 
+        * **2.1.2.3.** Facebook Login should be available for users, and necessary information should be retrieved from facebook [Facebook Login Web](https://developers.facebook.com/docs/facebook-login/web)
   * **2.2.** Back-End Development
     * **2.2.1.** Database
       * **2.2.1.1.** PostgreSQL should be used as the database driver.
