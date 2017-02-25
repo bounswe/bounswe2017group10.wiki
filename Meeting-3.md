@@ -22,7 +22,7 @@ In front of the Lounge Computer Engineering Department at Boğaziçi University,
 # Action Points
 
 * Key points for the user requirements will be written _by Emirhan Karagül till saturday night_ in order to specify the mockups.
-* Non-Functiional requirements will be revised and rewritten _by Yiğit Özkavcı before sunday night_.
+* Non-Functional requirements will be revised and rewritten _by Yiğit Özkavcı before sunday night_.
 * Functional requirements will be revised and rewritten _by Ege Mahleç before sunday night_.
 * User requirements will be rediscussed and rewritten _by Yiğit, Emirhan and Ege by monday evening_.
 * The draft of communication plan will be implemented, unnecessary channels will be removed and the purposes of the channels will be defined more precise _by Buse Ece Güldiken till monday evening_.
