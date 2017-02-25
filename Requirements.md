@@ -48,3 +48,9 @@
         * **2.2.2.4.1.** Web services shall serve data via endpoints for both Android and Web applications.
       * **2.2.2.5.** Back-End Application
         * **2.2.2.5.1.** Back-end application shall contain all the business logic including annotations (see 2.2.2.3).
+      * **2.2.2.6.** Availability
+        * **2.2.2.6.1.** System should be available 99.9% of the time.
+        * **2.2.2.6.2.** In the case of a failure, system should recover in at most 1 hour.
+      * **2.2.2.7.** Reliability
+        * **2.2.2.7.1.** System's test coverage should be over 96.0% all the time.
+        * **2.2.2.7.2.** Unit, integration and behavior tests shall be written to ensure reliability.
