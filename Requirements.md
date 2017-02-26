@@ -2,9 +2,19 @@
 
 * **1.** User Requirements  
  * **1.1.** Sign-up  
+   * **1.1.1.** The system shall have two login options  
+     * **1.1.1.1.** Facebook login shall be available for registering and shall access necessary profile data.  
+      * **1.1.1.2.** Sing-up form shall be available for users that are going to register without Facebook login.  
+    * **1.1.2.** All users should be able to choose a unique username while registering(Optional for facebook).
+    * **1.1.3.** Non-Facebook users shall choose a password for login.  
  * **1.2.** Login  
+   * **1.2.1.** Facebook registered users shall login via Facebook.
+    * **1.2.2.** Non-Facebook users shall login with their usernames or e-mails and passwords.  
  * **1.3.** User Profile  
  * **1.4.** User Types  
+    * **1.4.1.** Unregistered users shall only be able to view publicly available items. 
+    * **1.4.2.** Registered users shall be able to view publicly available items, add new items, comment on and upload media items.
+    * **1.4.3.** Moderators shall have all the authorities that registered users have, besides they shall be able to view all the items and shall have reporting permissions.
  * **1.5.** User Contribution  
  
 
