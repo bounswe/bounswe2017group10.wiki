@@ -1,11 +1,11 @@
 # Project Requirements
 
 * **1.** User Requirements  
- **1.1.** Sign-up  
- **1.2.** Login  
- **1.3.** User Profile  
- **1.4.** User Types  
- **1.5.** User Contribution  
+ * **1.1.** Sign-up  
+ * **1.2.** Login  
+ * **1.3.** User Profile  
+ * **1.4.** User Types  
+ * **1.5.** User Contribution  
  
 
 * **2.** System Requirements
