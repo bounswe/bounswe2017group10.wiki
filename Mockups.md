@@ -11,3 +11,15 @@
 * Displaying the search results:
 
 * Displaying the annotation view(Optional):
+
+# ANDROID MOCKUPS
+* Homepage:  
+![Homepage](http://imgur.com/vcrACXv)
+* After pressing sign-up button:
+![](http://imgur.com/UJRXaJw)
+* After pressing sign-in button:
+![](http://imgur.com/Er3aWQW)
+* After retrieving Pamukkale from results:
+![](http://imgur.com/ZokWrFT)
+* Settings Page:
+![](http://imgur.com/o9hRvBy)
