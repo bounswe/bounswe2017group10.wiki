@@ -19,7 +19,7 @@
     * **1.4.2.** Registered users shall be able to view publicly available items, add new items, comment on and upload media items.
     * **1.4.3.** Moderators shall have all the authorities that registered users have, besides they shall be able to view all the items and shall have reporting permissions.
  * **1.5.** User Contribution  
-  * **1.5.1.** Users shall be able to search for Cultural Heritage Items.  
+    * **1.5.1.** Users shall be able to search for Cultural Heritage Items.  
     * **1.5.2.** Users shall be able to comment on Cultural Heritage Items and Media Items.  
     * **1.5.3.** Users shall be able to comment on comments.  
     * **1.5.4.** Moderators shall be able to downvote private contents.  
