@@ -97,4 +97,4 @@
 * **Media Item:** Items that contain eighter a video, an image or an audio about a Cultural Heritage Item.
 * **Valid Password:** Password that contains at least one capital letter, one number and 7 characters.
 * **Labels:** Labels are tags that specify the Cultural Heritage Item: For a building it can be: "Byzantine" , "Baroque" or "Medieval", in order to make searching by content easier.
-* **Regular Registered Users:** Registered user / Moderator.
+* **Regular Registered Users:** Registered user - Moderator.
