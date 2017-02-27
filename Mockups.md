@@ -7,7 +7,7 @@
 * After retrieving Pamukkale from results:
 
 * Settings Page:
-
+![Settings Page](http://i64.tinypic.com/v4rxhu.jpg)
 * Displaying the search results:
 
 * Displaying the annotation view(Optional):
