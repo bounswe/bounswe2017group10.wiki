@@ -4,7 +4,7 @@
  * **1.1.** Sign-up  
    * **1.1.1.** User should have two login options  
      * **1.1.1.1.** Facebook login shall be available for registering and shall access necessary profile data.  
-      * **1.1.1.2.** Sing-up form shall be available for users that are going to register without Facebook login.  
+      * **1.1.1.2.** Sign-up form shall be available for users that are going to register without Facebook login.  
     * **1.1.2.** Users should be able to choose a unique and valid username while registering(Optional for facebook).
     * **1.1.3.** Non-Facebook users shall choose a valid password for login.  
  * **1.2.** Login  
@@ -23,9 +23,9 @@
     * **1.5.2.** Users shall be able to comment on Cultural Heritage Items and Media Items.  
     * **1.5.3.** Users shall be able to comment on comments.  
     * **1.5.4.** Moderators shall be able to downvote private contents.  
-    * **1.5.5.** Registered users shall be able to like comments.  
-    * **1.5.6.** Users shall be able to upload media items.  
-    * **1.5.7.** Users shall be able to create Cultural Heritage Items.  
+
+    * **1.5.5.** Users shall be able to upload media items.  
+    * **1.5.6.** Users shall be able to create Cultural Heritage Items.  
  
 
 * **2.** System Requirements
