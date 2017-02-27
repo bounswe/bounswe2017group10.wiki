@@ -7,7 +7,7 @@
         * **1.1.1.2.** Sign-up form shall be available for users that are going to register without Facebook login.  
       * **1.1.2.** Users should be able to choose a unique and valid username while registering(Optional for facebook).
       * **1.1.3.** Non-Facebook users shall choose a valid password for login.  
-    * **1.2. Login** 
+    * **1.2. Log-in** 
       * **1.2.1.** Facebook registered users shall login via Facebook.
       * **1.2.2.** Non-Facebook users shall login with their usernames or e-mails and passwords.  
     * **1.3. User Profile** 
