@@ -76,12 +76,12 @@
         * **2.2.2.7.2.** Unit, integration and behavior tests shall be written to ensure reliability.  
 
 # Glossary
-* Cultural Heritage Item:  
-* Annotation:  
-* Registered User:  
-* Moderator:  
-* Guest User:  
-* Public Item:    
-* Permission:  
-* Media Item:
-* Private Item:
+* **Cultural Heritage Item:**  
+* **Annotation:**  
+* **Registered User:**  
+* **Moderator:**  
+* **Guest User:**  
+* **Public Item:**    
+* **Permission:**  
+* **Media Item:**
+* **Private Item:**
