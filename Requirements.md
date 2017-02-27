@@ -22,8 +22,7 @@
     * **1.5.1.** Users shall be able to search for Cultural Heritage Items.  
     * **1.5.2.** Users shall be able to comment on Cultural Heritage Items and Media Items.  
     * **1.5.3.** Users shall be able to comment on comments.  
-    * **1.5.4.** Moderators shall be able to downvote private contents.  
-
+    * **1.5.4.** Moderators shall be able to downvote private contents. 
     * **1.5.5.** Users shall be able to upload media items.  
     * **1.5.6.** Users shall be able to create Cultural Heritage Items.  
  
