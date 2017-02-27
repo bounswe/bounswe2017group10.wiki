@@ -88,7 +88,8 @@
 * **Cultural Heritage Item:**  Items that represent real Cultural Heritage Items, that have labels, descriptions, annotations, location and media items linked to it.
 * **Annotation:**  Notes and informative comments linked to a cultural heritage item.
 * **Registered User:** Users that are able to view and upload and comment on public contents, also able to add annotations.  
-* **Moderator:**  A user type that can be granted to the registered users, allows them to view private contents and downvote private contents if they are inappropriate, incorrect or improper.
+* **Moderator:**  A user type that can be granted to the registered users, allows them to view private contents and downvote private contents.
+* **Downvote:** A tool to determine the contents, that are are inappropriate, incorrect or improper  
 * **Guest User:**  Non-registered users, who can only view public items.  
 * **Permission:**  Visibility and editebility of items.
 * **Public Item:**  Item can be viewed by all users, but can only be edited by registered users.  
@@ -96,3 +97,4 @@
 * **Media Item:** Items that contain eighter a video, an image or an audio about a Cultural Heritage Item.
 * **Valid Password:** Password that contains at least one capital letter, one number and 7 characters.
 * **Labels:** Labels are tags that specify the Cultural Heritage Item: For a building it can be: "Byzantine" , "Baroque" or "Medieval", in order to make searching by content easier.
+* **Regular Registered Users:** Registered user / Moderator.
