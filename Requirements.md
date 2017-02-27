@@ -5,8 +5,8 @@
    * **1.1.1.** User should have two login options  
      * **1.1.1.1.** Facebook login shall be available for registering and shall access necessary profile data.  
       * **1.1.1.2.** Sing-up form shall be available for users that are going to register without Facebook login.  
-    * **1.1.2.** Users should be able to choose a unique username while registering(Optional for facebook).
-    * **1.1.3.** Non-Facebook users shall choose a password for login.  
+    * **1.1.2.** Users should be able to choose a unique and valid username while registering(Optional for facebook).
+    * **1.1.3.** Non-Facebook users shall choose a valid password for login.  
  * **1.2.** Login  
    * **1.2.1.** Facebook registered users shall login via Facebook.
     * **1.2.2.** Non-Facebook users shall login with their usernames or e-mails and passwords.  
@@ -42,7 +42,9 @@
         * **2.1.2.2.1.** One of the media items can be chosen to represent post (ie. main image).
         * **2.1.2.2.2.** Has annotations.
       * **2.1.2.3.** Has location data linked to it.
-      * **2.1.2.4.** Has permissions (see 2.1.3).
+      * **2.1.2.4.** Has permissions (see 2.1.3).  
+       * **2.1.2.4.** Has Labels.
+
     * **2.1.3.** Permissions
       * **2.1.3.1.** Public: item can be viewed by all users, but can only be edited by registered users.
       * **2.1.3.2.** Private: items that are newly updated by belong to this permission group. They can be viewed by moderators (see 2.1.1.2.2).
@@ -83,12 +85,14 @@
         * **2.2.2.7.2.** Unit, integration and behavior tests shall be written to ensure reliability.  
 
 # Glossary
-* **Cultural Heritage Item:**  
-* **Annotation:**  
-* **Registered User:**  
-* **Moderator:**  
-* **Guest User:**  
-* **Public Item:**    
-* **Permission:**  
-* **Media Item:**
-* **Private Item:**
+* **Cultural Heritage Item:**  Items that represent real Cultural Heritage Items, that have labels, descriptions, annotations, location and media items linked to it.
+* **Annotation:**  Notes and informative comments linked to a cultural heritage item.
+* **Registered User:** Users that are able to view and upload and comment on public contents, also able to add annotations.  
+* **Moderator:**  A user type that can be granted to the registered users, allows them to view private contents and downvote private contents if they are inappropriate, incorrect or improper.
+* **Guest User:**  Non-registered users, who can only view public items.  
+* **Permission:**  Visibility and editebility of items.
+* **Public Item:**  Item can be viewed by all users, but can only be edited by registered users.  
+* **Private Item:**  Items that are newly updated by belong to this permission group. They can be viewed by moderators  
+* **Media Item:** Items that contain eighter a video, an image or an audio about a Cultural Heritage Item.
+* **Valid Password:** Password that contains at least one capital letter, one number and 7 characters.
+* **Labels:** Labels are tags that specify the Cultural Heritage Item: For a building it can be: "Byzantine" , "Baroque" or "Medieval", in order to make searching by content easier.
