@@ -14,12 +14,12 @@
 
 # ANDROID MOCKUPS
 * Homepage:  
-![Homepage](http://imgur.com/vcrACXv)
+![Homepage](http://imgur.com/vcrACXv.jpg)
 * After pressing sign-up button:
-![](http://imgur.com/UJRXaJw)
+![](http://imgur.com/UJRXaJw.jpg)
 * After pressing sign-in button:
-![](http://imgur.com/Er3aWQW)
+![](http://imgur.com/Er3aWQW.jpg)
 * After retrieving Pamukkale from results:
-![](http://imgur.com/ZokWrFT)
+![](http://imgur.com/ZokWrFT.jpg)
 * Settings Page:
-![](http://imgur.com/o9hRvBy)
+![](http://imgur.com/o9hRvBy.jpg)
