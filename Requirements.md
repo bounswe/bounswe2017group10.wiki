@@ -11,6 +11,9 @@
    * **1.2.1.** Facebook registered users shall login via Facebook.
     * **1.2.2.** Non-Facebook users shall login with their usernames or e-mails and passwords.  
  * **1.3.** User Profile  
+   * **1.3.1.** Users shall be able to update their personal information. 
+    * **1.3.2.** Users shall be able to update their interest for different type of items.
+     * **1.3.3.** Users should be able to invite their friends via e-mail, whatsapp and facebook.
  * **1.4.** User Types  
     * **1.4.1.** Unregistered users shall only be able to view publicly available items. 
     * **1.4.2.** Registered users shall be able to view publicly available items, add new items, comment on and upload media items.
@@ -70,4 +73,15 @@
         * **2.2.2.6.2.** In the case of a failure, system should recover in at most 1 hour.
       * **2.2.2.7.** Reliability
         * **2.2.2.7.1.** System's test coverage should be over 96.0% all the time.
-        * **2.2.2.7.2.** Unit, integration and behavior tests shall be written to ensure reliability.
+        * **2.2.2.7.2.** Unit, integration and behavior tests shall be written to ensure reliability.  
+
+# Glossary
+* Cultural Heritage Item:  
+* Annotation:  
+* Registered User:  
+* Moderator:  
+* Guest User:  
+* Public Item:    
+* Permission:  
+* Media Item:
+* Private Item:
