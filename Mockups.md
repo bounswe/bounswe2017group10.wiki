@@ -16,10 +16,10 @@
 * Homepage:  
 ![Homepage](http://imgur.com/vcrACXv.jpg)
 * After pressing sign-up button:
-![](http://imgur.com/UJRXaJw.jpg)
+![Sign-up Screen](http://imgur.com/UJRXaJw.jpg)
 * After pressing sign-in button:
-![](http://imgur.com/Er3aWQW.jpg)
+![Sign-in Screen](http://imgur.com/Er3aWQW.jpg)
 * After retrieving Pamukkale from results:
-![](http://imgur.com/ZokWrFT.jpg)
+![Item Screen](http://imgur.com/ZokWrFT.jpg)
 * Settings Page:
-![](http://imgur.com/o9hRvBy.jpg)
+![Settings Screen](http://imgur.com/o9hRvBy.jpg)
