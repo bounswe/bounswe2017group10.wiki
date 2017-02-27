@@ -4,6 +4,7 @@
 ## Project Document  
 * [Requirements](https://github.com/bounswe/bounswe2017group10/wiki/Requirements)  
 * [Communication Plan](https://github.com/bounswe/bounswe2017group10/wiki/Communication-Plan)  
+* [Mockups](https://github.com/bounswe/bounswe2017group10/wiki/Mockups)
 
 ## Specifications  
 * [How To Create An Issue] (https://github.com/bounswe/bounswe2017group10/wiki/How-To-Create-An-Issue)  
