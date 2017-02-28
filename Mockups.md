@@ -5,7 +5,7 @@
 * After pressing sign-up/sign-in button:
 ![](http://i.imgur.com/haQrNc6.png)
 * After retrieving Pamukkale from results:
-
+![](http://i.imgur.com/S3nsXAG.png)
 * Settings Page:
 ![Settings Page](http://i67.tinypic.com/2yklwlt.png)
 * Displaying the search results:
