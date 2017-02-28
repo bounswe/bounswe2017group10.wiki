@@ -3,7 +3,7 @@
 * Homepage:  
 ![Homepage](http://i.imgur.com/2OZdkGW.png)
 * After pressing sign-up/sign-in button:
-![](http://i.imgur.com/haQrNc6.png)
+![](http://i.imgur.com/0BVnOse.png)
 * After retrieving Pamukkale from results:
 ![](http://i.imgur.com/S3nsXAG.png)
 * Settings Page:
