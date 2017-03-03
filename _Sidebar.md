@@ -2,7 +2,7 @@
 * [API Research](https://github.com/bounswe/bounswe2017group10/wiki/Api-Research)  
 
 ## Project Document  
-* [Software Requirements Specification](https://github.com/bounswe/bounswe2017group10/wiki/Requirements)  
+* [Software Requirements Specification](https://github.com/bounswe/bounswe2017group10/wiki/Software-Requirements-Specification)  
 * [Communication Plan](https://github.com/bounswe/bounswe2017group10/wiki/Communication-Plan)  
 * [Mockups](https://github.com/bounswe/bounswe2017group10/wiki/Mockups)
 
