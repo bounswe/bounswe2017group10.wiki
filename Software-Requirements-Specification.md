@@ -11,7 +11,7 @@
       * **1.2.2.** Non-Facebook users shall login with their usernames or e-mails and passwords.  
     * **1.3. User Profile** 
       * **1.3.1.** Users shall be able to update their personal information. 
-      * **1.3.2.** Users shall be able to update their interest for different type of items.
+      * **1.3.2.** Users shall be able to choose their interest for different type of items.
       * **1.3.3.** Users should be able to invite their friends via e-mail, whatsapp and facebook.
     * **1.4. User Types**
       * **1.4.1.** Unregistered users shall only be able to view publicly available items. 
@@ -61,8 +61,11 @@
       * **2.1.6.4.** System shall allow add link in the text of the annotation to give another media item as reference. 
       * **2.1.6.5.** System shall allow user to add comment to annotations.
       * **2.1.6.6.** System shall allow user to see the comments about these annotations if user clicks the annotation located on the media item.
+    * **2.1.7. Recommendations**
+      * **2.1.7.1.** System shall give recommendations to the user 
+        * **2.1.7.1.1** System shall give recommendations to the user based on tags
+        * **2.1.7.1.2** System shall give recommendations to the user based on item's location
 
- 
   * **2.2. Non-Functional Requirements**
     * **2.2.1. Front-End Development**
       * **2.2.1.1. Android Application**
