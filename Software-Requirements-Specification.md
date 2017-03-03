@@ -1,4 +1,3 @@
-# Project Requirements
 
 * **1. User Requirements** 
     * **1.1. Sign-up** 
