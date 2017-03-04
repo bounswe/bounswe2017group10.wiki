@@ -14,7 +14,7 @@
 - **2.** If user wants to login via Facebook
   - **2.1.** User clicks "Login with Facebook" button.
   - **2.2.** In the openned pop-up, user allows the access for his/her Facebook account.
-- **3.** If user wants to login via website
+- **3.** If user wants to login via e-mail
   - **3.1.** In "Login" box, user enters his/her e-mail and password and clicks login.
 
 **Postconditions**
@@ -36,7 +36,7 @@
 - **2.** If user wants to register via Facebook
   - **2.1.** User clicks "Register with Facebook" button.
   - **2.2.** In the openned pop-up, user allows the access for his/her Facebook account.
-- **3.** If user wants to login via website
+- **3.** If user wants to login via e-mail
   - **3.1.** In "Login" box, user enters his/her e-mail and password and clicks login.
 - **4.** User gets in the application right away. S/he is redirected into homepage after successful register
 
