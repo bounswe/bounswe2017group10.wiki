@@ -10,7 +10,7 @@
 - User should be registered
 
 **Steps**
-- **1.** From the navigation bar, user clicks to "Login" link.
+- **1.** From the navigation bar, user clicks to "Login/Signup" link.
 - **2.** If user wants to login via Facebook
   - **2.1.** User clicks "Login with Facebook" button.
   - **2.2.** In the openned pop-up, user allows the access for his/her Facebook account.
@@ -24,15 +24,24 @@
 
 **Register**
 ---
-**Actor(s):**
+**Actor(s):** Guest users.
 
-**Goal:**
+**Goal:** To successfully register to the system.
 
 **Preconditions**
-
-**Description**
+- User should be non-registered (ie. his/her e-mail does not exists in the system database)
 
 **Steps**
+- **1.** From the navigation bar, user clicks to "Login/Signup" link.
+- **2.** If user wants to register via Facebook
+  - **2.1.** User clicks "Register with Facebook" button.
+  - **2.2.** In the openned pop-up, user allows the access for his/her Facebook account.
+- **3.** If user wants to login via website
+  - **3.1.** In "Login" box, user enters his/her e-mail and password and clicks login.
+- **4.** User gets in the application right away. S/he is redirected into homepage after successful register
+
+**Postconditions**
+- User gets an e-mail asking for her/his email for account validation. (?)
 
 ***
 
@@ -81,9 +90,66 @@ Search is the most fundamental feature in the system. It basically lets user per
 
 ***
 
+**Create a Cultural Heritage Entry**
+---
+**Actor(s):** Registered and Moderator users.
+
+**Goal:** To create a cultural heritage entry.
+
+**Preconditions**
+- User should be registered
+- User should have her/his e-mails verified
+
+**Steps**
+- **1.** From the navigation bar, user clicks to "Explore" link
+- **2.** User clicks to "Add New" button in "Explore" page
+- **3.** User enters title of the cultural heritage
+- **4.** User enters description of the cultural heritage
+- **5.** [Optional] User clicks the upload button and uploads one or more media items
+- **6.** User clicks "Create" button to create cultural heritage
+
+**Postconditions**
+- A new cultural heritage entry is added to system
+- Newly added cultural heritage item is in unverified status, meaning only moderators can see it
+- Newly added cultural heritage item needs verification before being publicly available
+
+***
+
+**Add Comment on a Cultural Heritage Entry**
+---
+**Actor(s):** Registered and Moderator users
+
+**Goal:** To put a comment on a cultural heritage item
+
+**Preconditions**
+- User should be registered
+
+**Steps**
+- **1.** In the `show` page of any cultural heritage item, user clicks the "Comment" textbox.
+- **2.** User writes her/his comment to the textbox, and clicks "Create Comment" button.
+
+**Postcondition**
+- A comment is added and associated with the specific culture heritage item user commented on
+
+***
 **Add an Annotation**
 ---
-**Actor(s):**
+**Actor(s):** Registered and Moderator users
+
+**Goal:** To add an annotation to a cultural heritage item
+
+**Preconditions**
+- User should be registered
+
+**Description**
+
+**Steps**
+
+***
+
+**Approve/Disapprove an Unverified Content**
+---
+**Actor(s):** Moderator users
 
 **Goal:**
 
@@ -94,30 +160,3 @@ Search is the most fundamental feature in the system. It basically lets user per
 **Steps**
 
 ***
-
-**Create a Cultural Heritage Item**
----
-**Actor(s):**
-
-**Goal:**
-
-**Preconditions**
-
-**Description**
-
-**Steps**
-
-***
-
-**Add Comment on a Cultural Heritage Item**
----
-**Actor(s):**
-
-**Goal:**
-
-**Preconditions**
-
-**Description**
-
-**Steps**
-
