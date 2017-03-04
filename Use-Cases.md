@@ -142,8 +142,25 @@ Search is the most fundamental feature in the system. It basically lets user per
 - User should be registered
 
 **Description**
+- Users can add annotations to any part of a cultural heritage item, including its description and media items.
 
 **Steps**
+- **1.** From the navigation bar, user clicks to "Explore" link
+- **2.** User selects a cultural heritage item s/he wants to add annotation to
+- **3.** If user wants to add annotation to the description:
+  - **3.1.** There is a small pen icon at the top right of the description, user clicks it
+  - **3.2.** A popup is shown asking user to enter annotation text
+  - **3.3.** After filling the popup textbox, user clicks "Add Annotation" button
+- **4.** If user wants to add annotation to any of the media items
+  - **4.1.** There is a small pen icon at the top of any media item, user clicks it
+  - **4.2.** Every part of the screen gets dark, except that media item; user clicks desired part of the media item
+  - **4.2.** A popup is shown asking user to enter annotation text
+  - **4.3.** After filling the popup textbox, user clicks "Add Annotation" button
+
+**Postconditions**
+- A new annotation is added to description or any of the media items of the cultural heritage item.
+- If annotation is added to a media item, it's associated with the specific region of that media item.
+- If annotation is added to the description, it's associated with a specific string inside this description.
 
 ***
 
