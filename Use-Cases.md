@@ -1,6 +1,63 @@
 ***
 
-Use Case: **Search**
+**Login**
+---
+**Actor(s):** Registered and Moderator users.
+
+**Goal:** To successfully login into the system
+
+**Preconditions**
+- User should be registered
+
+**Steps**
+- **1.** From the navigation bar, user clicks to "Login" link.
+- **2.** If user wants to login via Facebook
+  - **2.1.** User clicks "Login with Facebook" button.
+  - **2.2.** In the openned pop-up, user allows the access for his/her Facebook account.
+- **3.** If user wants to login via website
+  - **3.1.** In "Login" box, user enters his/her e-mail and password and clicks login.
+
+**Postconditions**
+- User is logged in and can also perform actions that is allowed only for authenticated users.
+
+***
+
+**Register**
+---
+**Actor(s):**
+
+**Goal:**
+
+**Preconditions**
+
+**Description**
+
+**Steps**
+
+***
+
+**Edit Profile**
+---
+**Actor(s):** Registered and Moderator users.
+
+**Goal:** To edit profile info.
+
+**Preconditions**
+- User must be registered.
+
+**Steps**
+- **1.** User clicks to his/her name from the navigation bar and selects "Profile" link.
+- **2.** If user wants to modify his/her password
+  - **2.1.** S/he fills the "New password" and "Confirmation" fields, and click "Update" button.
+- **3.** If user wants to modify his/her another than password information
+  - **3.1.** User chooses the info s/he wants to update, modifies the text and clicks "Update Profile".
+
+**Postconditions**
+- Page will be refreshed and user's info will be updated.
+
+***
+
+**Search**
 ---
 **Actor(s):** Guest, Registered and Moderator users
 
@@ -24,50 +81,7 @@ Search is the most fundamental feature in the system. It basically lets user per
 
 ***
 
-Use Case: **Edit Profile**
----
-**Actor(s):** Registered and Moderator users.
-
-**Goal:** To edit profile info.
-
-**Preconditions**
-- User must be registered.
-
-**Steps**
-- **1.** User clicks to his/her name from the navigation bar and selects "Profile" link.
-- **2.** If user wants to modify his/her password
-  - **2.1.** S/he fills the "New password" and "Confirmation" fields, and click "Update" button.
-- **3.** If user wants to modify his/her another than password information
-  - **3.1.** User chooses the info s/he wants to update, modifies the text and clicks "Update Profile".
-
-**Postconditions**
-- Page will be refreshed and user's info will be updated.
-
-***
-
-Use Case: **Login**
----
-**Actor(s):** Registered and Moderator users.
-
-**Goal:** To successfully login into the system
-
-**Preconditions**
-- User should be registered
-
-**Steps**
-- **1.** From the navigation bar, user clicks to "Login" link.
-- **2.** If user wants to login via Facebook
-  - **2.1.** User clicks "Login with Facebook" button.
-  - **2.2.** In the openned pop-up, user allows the access for his/her Facebook account.
-- **3.** If user wants to login via website
-  - **3.1.** In "Login" box, user enters his/her e-mail and password and clicks login.
-
-**Postconditions**
-- User is logged in and can also perform actions that is allowed only for authenticated users.
-
-***
-
-Use Case: **Register**
+**Add an Annotation**
 ---
 **Actor(s):**
 
@@ -81,7 +95,7 @@ Use Case: **Register**
 
 ***
 
-Use Case: **Adding an Annotation**
+**Create a Cultural Heritage Item**
 ---
 **Actor(s):**
 
@@ -95,7 +109,7 @@ Use Case: **Adding an Annotation**
 
 ***
 
-Use Case: **Add Comment on a Cultural Heritage Item**
+**Add Comment on a Cultural Heritage Item**
 ---
 **Actor(s):**
 
@@ -106,5 +120,4 @@ Use Case: **Add Comment on a Cultural Heritage Item**
 **Description**
 
 **Steps**
-
 
