@@ -1,10 +1,13 @@
 # WEB MOCKUPS
 
 * Homepage:  
+Ramazan was sitting at home and he was bored. He decided to plan his cultural travel in spring break. To do this, he opened culturel heritage web application. He was directed the homepage.
 ![Homepage](http://i.imgur.com/gS0hOuV.png)
-* After pressing sign-up/sign-in button:
+* After pressing sign-up/sign-in button:  
+Ramazan wanted to sign up this application, then he pressed sign-up/sign-in button. He was directed sign up page
 ![](http://i.imgur.com/agxPANs.png)
-* After searching for Denizli,Turkey results:  
+* After searching for Denizli,Turkey results:   
+Ramazan wanted to travel Denizli. So he wrote Denizli,Turkey in search section. Then he clicked the search button. Cultaral heritages were listed below. And recommendations were listed on right side bar. 
 ![](http://i.imgur.com/3PIK9b1.png)
 * After retrieving pamukkale from results  
 ![](http://i.imgur.com/PDHzPhK.png)
