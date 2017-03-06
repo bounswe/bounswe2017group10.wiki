@@ -22,7 +22,7 @@ He wanted to see annotations and he was clicked annotations button.
 Ramazan wanted to add a new culturel heritage item and he clicked the create item button. He was directed the create item page. There are sections to write informations about heritage.
 ![](http://i.imgur.com/LBVzkuv.png)
 * After clicking edit settings:  
-he wanted to edit his password. He opened this page.
+He wanted to edit his password. He opened this page.
 ![](http://i.imgur.com/DboID0B.png)
 
 * Displaying the annotation view(Optional):
