@@ -1,13 +1,13 @@
 # WEB MOCKUPS
 
 * Homepage:  
-Ramazan was sitting at home and he was bored. He decided to plan his cultural travel in spring break. To do this, he opened culturel heritage web application. He was directed the homepage.
+Ege was sitting at home and he was bored. He decided to plan his cultural travel in spring break. To do this, he opened culturel heritage web application. He was directed the homepage.
 ![Homepage](http://i.imgur.com/gS0hOuV.png)
 * After pressing sign-up/sign-in button:  
-Ramazan wanted to sign up this application, then he pressed sign-up/sign-in button. He was directed sign up page
+Ege wanted to sign up this application, then he pressed sign-up/sign-in button. He was directed sign up page
 ![](http://i.imgur.com/agxPANs.png)
 * After searching for Denizli,Turkey results:   
-Ramazan wanted to travel Denizli. So he wrote Denizli,Turkey in search section. Then he clicked the search button. Cultaral heritages were listed below. And recommendations were listed on right side bar. 
+Ege wanted to travel Denizli. So he wrote Denizli,Turkey in search section. Then he clicked the search button. Cultaral heritages were listed below. And recommendations were listed on right side bar. 
 ![](http://i.imgur.com/3PIK9b1.png)
 * After retrieving pamukkale from results:   
 He wanted to see Pamukkale. And to take information about Pamukkale, he clicked it. Then he was directed this page. There are informations on right and media items and recommendation on left side.  
@@ -19,7 +19,7 @@ He wanted to see comments written by people who have travelled to Pamukkale befo
 He wanted to see annotations and he was clicked annotations button.
 ![](http://i.imgur.com/gLseFSS.png)
 * After clicking create item:  
-Ramazan wanted to add a new culturel heritage item and he clicked the create item button. He was directed the create item page. There are sections to write informations about heritage.
+Ege wanted to add a new culturel heritage item and he clicked the create item button. He was directed the create item page. There are sections to write informations about heritage.
 ![](http://i.imgur.com/LBVzkuv.png)
 * After clicking edit settings:  
 He wanted to edit his password. He opened this page.
