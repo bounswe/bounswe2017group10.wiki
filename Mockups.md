@@ -1,14 +1,21 @@
 # WEB MOCKUPS
 
 * Homepage:  
-![Homepage](http://i.imgur.com/2OZdkGW.png)
+![Homepage](http://i.imgur.com/gS0hOuV.png)
 * After pressing sign-up/sign-in button:
-![](http://i.imgur.com/0BVnOse.png)
-* After retrieving Pamukkale from results:
-![](http://i.imgur.com/S3nsXAG.png)
-* Settings Page:
-![Settings Page](http://i67.tinypic.com/2yklwlt.png)
-* Displaying the search results:
+![](http://i.imgur.com/agxPANs.png)
+* After searching for Denizli,Turkey results:  
+![](http://i.imgur.com/3PIK9b1.png)
+* After retrieving pamukkale from results  
+![](http://i.imgur.com/PDHzPhK.png)
+* After clicking comment
+![](http://i.imgur.com/w3ia9Gx.png)
+* After clicking annotation view:
+![](http://i.imgur.com/gLseFSS.png)
+* After clicking create item:
+![](http://i.imgur.com/LBVzkuv.png)
+* After clicking edit settings:
+![](http://i.imgur.com/DboID0B.png)
 
 * Displaying the annotation view(Optional):
 
