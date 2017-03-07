@@ -1,13 +1,13 @@
 # WEB MOCKUPS
 
 * Homepage:  
-Ege was sitting at home and he was bored. He decided to plan his cultural travel in spring break. To do this, he opened culturel heritage web application. He was directed the homepage.
+Ege was sitting at home and he was bored. He decided to plan his cultural travel in spring break. To do this, he opened culturel heritage web application. He was directed to the homepage.
 ![Homepage](http://i.imgur.com/gS0hOuV.png)
 * After pressing sign-up/sign-in button:  
-Ege wanted to sign up this application, then he pressed sign-up/sign-in button. He was directed sign up page
+Ege wanted to sign up to this application, then he pressed sign-up/sign-in button. He was directed to the authentication page.
 ![](http://i.imgur.com/agxPANs.png)
 * After searching for Denizli,Turkey results:   
-Ege wanted to travel Denizli. So he wrote Denizli,Turkey in search section. Then he clicked the search button. Cultaral heritages were listed below. And recommendations were listed on right side bar. 
+Ege wanted to travel to Denizli. So he wrote Denizli,Turkey in search section. Then he clicked the search button. Cultural heritages were listed below. And recommendations were listed on the right side bar. 
 ![](http://i.imgur.com/3PIK9b1.png)
 * After retrieving pamukkale from results:   
 He wanted to see Pamukkale. And to take information about Pamukkale, he clicked it. Then he was directed this page. There are informations on right and media items and recommendation on left side.  
@@ -16,16 +16,14 @@ He wanted to see Pamukkale. And to take information about Pamukkale, he clicked 
 He wanted to see comments written by people who have travelled to Pamukkale before. Then he clicked comments button.
 ![](http://i.imgur.com/w3ia9Gx.png)
 * After clicking annotation view:  
-He wanted to see annotations and he was clicked annotations button.
+He wanted to see annotations and he clicked annotations button.
 ![](http://i.imgur.com/gLseFSS.png)
 * After clicking create item:  
-Ege wanted to add a new culturel heritage item and he clicked the create item button. He was directed the create item page. There are sections to write informations about heritage.
+Ege wanted to add a new culturel heritage item and he clicked the create item button. He was directed the create item page. There are sections to write informations about the heritage item.
 ![](http://i.imgur.com/LBVzkuv.png)
 * After clicking edit settings:  
-He wanted to edit his password. He opened this page.
+He wanted to edit his password. He opened the edit profile page.
 ![](http://i.imgur.com/DboID0B.png)
-
-* Displaying the annotation view(Optional):
 
 # ANDROID MOCKUPS
 * Homepage:  
