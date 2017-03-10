@@ -1,7 +1,7 @@
 
 * **1. User Requirements** 
     * **1.1. Sign-up** 
-      * **1.1.1.** User should have two login options  
+      * **1.1.1.** User should have two signup options  
         * **1.1.1.1.** Facebook login shall be available for registering and shall access necessary profile data.  
         * **1.1.1.2.** Sign-up form shall be available for users that are going to register without Facebook login.  
       * **1.1.2.** Users should be able to choose a unique and valid username while registering(Optional for facebook).
