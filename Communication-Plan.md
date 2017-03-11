@@ -22,4 +22,7 @@
 | Team | Non face to face meetings   |   Skype |  Desktop and Mobile   | When additional meetings are required
 | Team | Synchronizing documents while brainstorming   |   Drive |  Mobile and Web   | During Meetings and when document sync is needed
 | Team | To discuss about project milestones and tasks   |  Meeting | NH Çatı and   Cmpe Lounge    | Weekly(Friday at 17.00 pm)
-| Customers + Team | To demonstrate and talk about customers expectations      | Meeting |    Boğaziçi University    | When Required
+| Customers + Team | To demonstrate and talk about customers expectations      | Meeting |    Boğaziçi University    | When Required  
+
+
+*Github issue management system was synched with slack to notify everytime an issue is opened.
