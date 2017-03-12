@@ -6,6 +6,7 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2017group10/wiki/Communication-Plan)  
 * [Mockups](https://github.com/bounswe/bounswe2017group10/wiki/Mockups)
 * [Use Cases](https://github.com/bounswe/bounswe2017group10/wiki/Use-Cases)
+* [Use Case Scenarios](https://github.com/bounswe/bounswe2017group10/wiki/Use-Case-Scenarios)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2017group10/wiki/Use-Case-Diagram)  
 
 ## Specifications  
