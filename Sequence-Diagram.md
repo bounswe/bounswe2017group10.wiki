@@ -1,0 +1,1 @@
+![](https://github.com/bounswe/bounswe2017group10/blob/master/sequenceDiagram/sequenceDiagramForSearching/sequenceDiagramSearch.png)
