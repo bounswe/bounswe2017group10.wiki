@@ -9,7 +9,7 @@
 * [Use Case Scenarios](https://github.com/bounswe/bounswe2017group10/wiki/Use-Case-Scenarios)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2017group10/wiki/Use-Case-Diagram)  
 * [Class Diagram](https://github.com/bounswe/bounswe2017group10/wiki/Class-Diagram)
-
+* [Sequence Diagram](https://github.com/bounswe/bounswe2017group10/wiki/Sequence-Diagram)
 ## Specifications  
 * [How To Create An Issue] (https://github.com/bounswe/bounswe2017group10/wiki/How-To-Create-An-Issue)  
 
