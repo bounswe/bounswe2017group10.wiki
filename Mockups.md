@@ -2,7 +2,7 @@
 
 * Homepage:  
 Ege was sitting at home and he was bored. He decided to plan his cultural travel in spring break. To do this, he opened culturel heritage web application. He was directed to the homepage.
-![Homepage](http://i.imgur.com/eWcXmln.jpg)
+![Homepage](http://i.imgur.com/gS0hOuV.png)
 * After pressing sign-up/sign-in button:  
 Ege wanted to sign up to this application, then he pressed sign-up/sign-in button. He was directed to the authentication page.
 ![](http://i.imgur.com/agxPANs.png)
