@@ -2,7 +2,7 @@
 
 * Homepage:  
 Ege was sitting at home and he was bored. He decided to plan his cultural travel in spring break. To do this, he opened culturel heritage web application. He was directed to the homepage.
-![Homepage](http://i.imgur.com/gS0hOuV.png)
+![Homepage](http://i.imgur.com/eWcXmln.jpg)
 * After pressing sign-up/sign-in button:  
 Ege wanted to sign up to this application, then he pressed sign-up/sign-in button. He was directed to the authentication page.
 ![](http://i.imgur.com/agxPANs.png)
@@ -31,13 +31,19 @@ He wanted to edit his password. He opened the edit profile page.
 ![Homepage](http://imgur.com/vcrACXv.jpg)
 * After pressing sign-up button:
 
-![Sign-up Screen](http://imgur.com/UJRXaJw.jpg)
+![Sign-up Screen](http://imgur.com/PYmKwJY.jpg)
 * After pressing sign-in button:
 
-![Sign-in Screen](http://imgur.com/Er3aWQW.jpg)
+![Sign-in Screen](http://imgur.com/OxPWcrr.jpg)
+* After searching for Pamukkale results:
+
+![](http://imgur.com/2jyXEsW.jpg)
 * After retrieving Pamukkale from results:
 
-![Item Screen](http://imgur.com/ZokWrFT.jpg)
+![Item Screen](http://imgur.com/NHA3szb.jpg)
 * Settings Page:
 
 ![Settings Screen](http://imgur.com/o9hRvBy.jpg)
+* After clicking create item:  
+
+![](http://imgur.com/JHTRsel.jpg)
