@@ -9,16 +9,16 @@
 * [Use Case Scenarios](https://github.com/bounswe/bounswe2017group10/wiki/Use-Case-Scenarios)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2017group10/wiki/Use-Case-Diagram)  
 * [Class Diagram](https://github.com/bounswe/bounswe2017group10/wiki/Class-Diagram)
-* [Sequence Diagram](https://github.com/bounswe/bounswe2017group10/wiki/Sequence-Diagram)
+* [Sequence Diagram](https://github.com/bounswe/bounswe2017group10/wiki/Sequence-Diagram)  
 
 ## Specifications  
 * [How To Create An Issue] (https://github.com/bounswe/bounswe2017group10/wiki/How-To-Create-An-Issue)  
 
 ## Meeting Notes  
 * [Meeting 1] (https://github.com/bounswe/bounswe2017group10/wiki/Meeting-1)  
-* [Meeting 2] (https://github.com/bounswe/bounswe2017group10/wiki/Meeting-2)
+* [Meeting 2] (https://github.com/bounswe/bounswe2017group10/wiki/Meeting-2)  
 * [Meeting 3] (https://github.com/bounswe/bounswe2017group10/wiki/Meeting-3) 
-* [Meeting 4] (https://github.com/bounswe/bounswe2017group10/wiki/Meeting-4)
+* [Meeting 4] (https://github.com/bounswe/bounswe2017group10/wiki/Meeting-4)  
 * [Meeting 5] (https://github.com/bounswe/bounswe2017group10/wiki/Meeting-5) 
 
 ## Group Members  
