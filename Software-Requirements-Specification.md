@@ -14,17 +14,16 @@
       * **1.3.2.** Users shall be able to choose their interest for different type of items.
       * **1.3.3.** Users should be able to invite their friends via e-mail, whatsapp and facebook.
     * **1.4. User Types**
-      * **1.4.1.** Unregistered users shall only be able to view publicly available items. 
-      * **1.4.2.** Registered users shall be able to view publicly available items, add new items, comment on and upload media items.
-      * **1.4.3.** Moderators shall have all the authorities that registered users have, besides they shall be able to view all the items and shall have reporting permissions.
+      * **1.4.1.** Unregistered users shall only be able to view items. 
+      * **1.4.2.** Registered users shall be able to view items, add new items, comment on and upload media items.
+      
     * **1.5. User Contribution** 
       * **1.5.1.** Users shall be able to search for Cultural Heritage Items.  
       * **1.5.2.** Users shall be able to comment on Cultural Heritage Items and Media Items.  
       * **1.5.3.** Users shall be able to comment on comments.  
-      * **1.5.4.** Moderators shall be able to downvote private contents. 
-      * **1.5.5.** Users shall be able to upload media items.  
-      * **1.5.6.** Users shall be able to create Cultural Heritage Items.  
- 
+      * **1.5.4.** Users shall be able to upload media items.  
+      * **1.5.5.** Users shall be able to create Cultural Heritage Items.  
+      * **1.5.6.** Users shall be able to report Cultural Heritage Items, media items, comments and annotations.   
 
 * **2. System Requirements**
   * **2.1. Functional Requirements** 
@@ -41,31 +40,29 @@
       * **2.1.3.1.** If the user who registered via e-mail enters password which matches with the e-mail address, the system shall log user in. 
       * **2.1.3.2.** If the user who registered via Facebook, the system shall log user in directly. 
       * **2.1.3.3.** System shall not display log-in page until user logs out, if the user logged in by using the same machine. 
-      * **2.1.3.4.**System shall allow registered user to become moderator and it shall be allowed registered user to change this option any time registered user wish. 
     * **2.1.4. Search**
       * **2.1.4.1.** System shall support autocomplete feature. 
       * **2.1.4.2.** System shall allow registered and guest user to search according to labels, users and cultural heritage item’s name and location. 
     * **2.1.5. Cultural Heritage Item**
       * **2.1.5.1.** System shall define separate permissions for all items, namely, cultural heritage items, media items, annotations and comments. 
       * **2.1.5.2.** System shall allow user to add comment to each item separetely such as adding comment to cultural heritage item, adding comments to media items and adding comments to annotations.
-      * **2.1.5.3.** System shall determine the hierarchy of items, cultural heritage items, media items, annotations and comments respectively. For example, if the cultural heritage item is private, system shall set its media items, annotations and comments private. 
-      * **2.1.5.4.** System shall allow guest user to view publicly available cultural heritage item, its publicly available media item, its publicly available annotations and its publicly available comments. System shall not allow guest user to see any private items.
-      * **2.1.5.5.** System shall allow registered users to view and add cultural heritage item, media items, annotations and comments. 
-      * **2.1.5.6.** System shall set the permission of cultural heritage items, media items, annotations and comments which are added by regular registered user, private for one day and system shall change its permission to public unless they are downvoted by three moderators. 
-      * **2.1.5.7.** System shall archive and delete cultural heritage item, media item, annotation and comment if moderators downvote it. 
-      * **2.1.5.8.** System shall give all the rights, which regular registers have, to moderators; besides system shall give rights to moderator to view private items and to vote the items added by regular registered users. System shall close voting after a day when item is added.
+      * **2.1.5.3.** System shall determine the hierarchy of items, cultural heritage items, media items, annotations and comments respectively.
+      * **2.1.5.4.** System shall allow guest user to view available cultural heritage item, its media items, its annotations and its comments.
+      * **2.1.5.5.** System shall allow registered users to view and add cultural heritage item, media items, annotations and comments.  
+      * **2.1.5.6.** System shall allow registered users to report cultural heritage items.
     * **2.1.6. Annotations**
       * **2.1.6.1.** System shall allow to add annotations on the media item. 
       * **2.1.6.2.** System shall allow to add multiple annotations on the same area of the media item. 
       * **2.1.6.3.** System shall support only text input as annotations. 
       * **2.1.6.4.** System shall allow add link in the text of the annotation to give another media item as reference. 
       * **2.1.6.5.** System shall allow user to add comment to annotations.
-      * **2.1.6.6.** System shall allow user to see the comments about these annotations if user clicks the annotation located on the media item.
+      * **2.1.6.6.** System shall allow registered user to see the comments about these annotations if user clicks the annotation located on the media item.
+      * **2.1.6.7.** System shall allow users to report inappropriate annotations.  
     * **2.1.7. Recommendations**
-      * **2.1.7.1.** System shall give recommendations to the user 
-        * **2.1.7.1.1** System shall give recommendations to the user based on tags
-        * **2.1.7.1.2** System shall give recommendations to the user based on item's location
-
+      * **2.1.7.1.** Recommendations on users feed
+        * **2.1.7.1.1** System shall generate recommendations based on users former visited items.  
+      * **2.1.7.2.** Recommendations on Heritage Item's page
+        * **2.1.7.2.1** System shall give recommendations on a Cultural Heritage Item's page according to its tags. 
   * **2.2. Non-Functional Requirements**
     * **2.2.1. Front-End Development**
       * **2.2.1.1. Android Application**
@@ -102,14 +99,9 @@
 # Glossary
 * **Cultural Heritage Item:**  Items that represent real Cultural Heritage Items, that have labels, descriptions, annotations, location and media items linked to it.
 * **Annotation:**  Notes and informative comments linked to a cultural heritage item.
-* **Registered User:** Users that are able to view and upload and comment on public contents, also able to add annotations.  
-* **Moderator:**  A user type that can be granted to the registered users, allows them to view private contents and downvote private contents.
-* **Downvote:** A tool to determine the contents, that are are inappropriate, incorrect or improper  
-* **Guest User:**  Non-registered users, who can only view public items.  
+* **Registered User:** Users that are able to view and upload and comment on contents, also able to add annotations.  
+* **Guest User:**  Non-registered users, who can only view items.  
 * **Permission:**  Right to view or edit items.
-* **Public Item:**  Item can be viewed by all users, but can only be edited by registered users.  
-* **Private Item:**  Items that are newly updated by belong to this permission group. They can be viewed by moderators  
 * **Media Item:** Items that contain either a video, an image or an audio about a Cultural Heritage Item.
 * **Valid Password:** Password that contains at least one capital letter, one number and 7 characters.
 * **Labels:** Labels are tags that specify the Cultural Heritage Item: For a building it can be: "Byzantine" , "Baroque" or "Medieval", in order to make searching by content easier.
-* **Regular Registered Users:** Registered user - Moderator.
