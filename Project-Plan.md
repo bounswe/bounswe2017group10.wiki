@@ -1,0 +1,1 @@
+[Gantt Chart](http://www.pdf.investintech.com/preview/e53c7bb0-0d98-11e7-922a-002590d31986/index.html)
