@@ -7,7 +7,7 @@
 ## Create Cultural Heritage Item
 ![](https://github.com/bounswe/bounswe2017group10/blob/master/Documentation/Sequence_Diagrams/createCHI.png)
 ## Search
-
+![](https://github.com/bounswe/bounswe2017group10/blob/master/sequenceDiagram/sequenceDiagramForSearching/sequenceDiagramSearch.png)
 ## Add Comment
 ![](https://github.com/bounswe/bounswe2017group10/blob/master/Documentation/Sequence_Diagrams/Commenting.jpg?raw=true)
 ## Add Annotation
