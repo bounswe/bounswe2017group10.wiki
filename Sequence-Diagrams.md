@@ -11,3 +11,4 @@
 ## Add Comment
 ![](https://github.com/bounswe/bounswe2017group10/blob/master/Documentation/Sequence_Diagrams/Commenting.jpg?raw=true)
 ## Add Annotation
+![](https://github.com/bounswe/bounswe2017group10/blob/master/Documentation/Sequence_Diagrams/addAnnotation.png?raw=true)
