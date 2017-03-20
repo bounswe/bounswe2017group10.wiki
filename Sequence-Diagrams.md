@@ -5,7 +5,7 @@
 ## Edit Profile
 ![](https://github.com/bounswe/bounswe2017group10/blob/master/Documentation/Sequence_Diagrams/Edit%20profil.jpg?raw=true)
 ## Create Cultural Heritage Item
-
+![](https://github.com/bounswe/bounswe2017group10/blob/master/Documentation/Sequence_Diagrams/createCHI.png)
 ## Search
 
 ## Add Comment
