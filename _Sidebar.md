@@ -20,7 +20,9 @@
 * [Meeting 2](https://github.com/bounswe/bounswe2017group10/wiki/Meeting-2)  
 * [Meeting 3](https://github.com/bounswe/bounswe2017group10/wiki/Meeting-3) 
 * [Meeting 4](https://github.com/bounswe/bounswe2017group10/wiki/Meeting-4)  
-* [Meeting 5](https://github.com/bounswe/bounswe2017group10/wiki/Meeting-5) 
+* [Meeting 5](https://github.com/bounswe/bounswe2017group10/wiki/Meeting-5)  
+* [Meeting 6](https://github.com/bounswe/bounswe2017group10/wiki/Meeting-6)  
+* [Meeting 7](https://github.com/bounswe/bounswe2017group10/wiki/Meeting-7) 
 
 ## Group Members  
 * [Ramazan Kani Türkmen](https://github.com/bounswe/bounswe2017group10/wiki/Ramazan-Kani-T%C3%BCrkmen)  
