@@ -1,1 +1,4 @@
-[Gantt Chart](http://www.pdf.investintech.com/preview/e53c7bb0-0d98-11e7-922a-002590d31986/index.html)
+[](http://i68.tinypic.com/14o37g6.png)
+
+[](http://i65.tinypic.com/2iiejoy.png)
+
