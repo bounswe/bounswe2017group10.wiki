@@ -10,7 +10,6 @@ Lounge at Computer Engineering Boğaziçi University, March 24th 17:00-18:00
 * Eray Sezgin
 * Yiğit Özkavcı
 
-##Agenda
 # Use Case Diagram
 * Add annotations and comments by user
 * Remove extension points.
