@@ -1,4 +1,4 @@
-[from milestone 1 up to milestone 2](http://i68.tinypic.com/14o37g6.jpg)
+[from milestone 1 up to milestone 2](https://github.com/bounswe/bounswe2017group10/blob/master/Documentation/Gantt_Chart/part1.png)
 
-[from milestone 3 up to milestone 5](http://i65.tinypic.com/2iiejoy.png)
+[from milestone 3 up to milestone 5](https://github.com/bounswe/bounswe2017group10/blob/master/Documentation/Gantt_Chart/part2.png)
 
