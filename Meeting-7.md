@@ -21,8 +21,8 @@ Lounge at Computer Engineering Boğaziçi University, March 24th 17:00-18:00
 * DBM will be used for database
 * All above will be instances
 
-#Revise class diagram
+# Revise class diagram
 
-#Project description
+# Project description
 * There will be link and description which redirects to wiki page and the master wiki
 
