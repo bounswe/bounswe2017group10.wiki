@@ -9,7 +9,7 @@
 - Whenever someone decides that the work on that feature branch is completed, s/he shall open a pull-request to merge the feature branch into **develop** branch. S/he should assign pull request to her/himself and assign 1 to 3 reviewers to that pull request. Only after review is completed, assignee (the one who opened the pull request) merges it into develop.
 
 # Code Standard
--- This part will be filled after team decides technology stack to use in the project.
+TODO: This part will be filled after team decides technology stack to use in the project.
 
 # API Documentation
 - [API Blueprint](https://apiblueprint.org/documentation/) should be used for documenting the API. ([A nice tool for writing previewing API blueprint](https://apiary.io/))
