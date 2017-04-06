@@ -1,1 +1,22 @@
 Welcome to the bounswe2017group10 wiki!
+
+## Members
+
+* [Ramazan Kani Türkmen](https://github.com/bounswe/bounswe2017group10/wiki/Ramazan-Kani-T%C3%BCrkmen)  
+* [Yiğit Özkavcı](https://github.com/bounswe/bounswe2017group10/wiki/Yi%C4%9Fit-%C3%96zkavc%C4%B1)  
+* [Aykut Bozkurt](https://github.com/bounswe/bounswe2017group10/wiki/Aykut-Bozkurt)  
+* [Buse Ece Güldiken](https://github.com/bounswe/bounswe2017group10/wiki/Buse-Ece-G%C3%BCldiken)  
+* [Ahmet Ege Mahleç](https://github.com/bounswe/bounswe2017group10/wiki/Ahmet-Ege-Mahle%C3%A7)  
+* [Abdullah Emirhan Karagül](https://github.com/bounswe/bounswe2017group10/wiki/Abdullah-Emirhan-Karag%C3%BCl)  
+* [Okay Demir](https://github.com/bounswe/bounswe2017group10/wiki/Okay-Demir)  
+* [Eray Sezgin](https://github.com/bounswe/bounswe2017group10/wiki/Eray-Sezgin)  
+* [Ali Kaan Gündüz (Communicator)](https://github.com/bounswe/bounswe2017group10/wiki/Ali-Kaan-G%C3%BCnd%C3%BCz)  
+
+## Meeting Notes 2017 
+* [Meeting 1 (10.02.17)](https://github.com/bounswe/bounswe2017group10/wiki/Meeting-1)  
+* [Meeting 2 (17.02.17)](https://github.com/bounswe/bounswe2017group10/wiki/Meeting-2)  
+* [Meeting 3 (24.02.17)](https://github.com/bounswe/bounswe2017group10/wiki/Meeting-3) 
+* [Meeting 4 (03.03.17)](https://github.com/bounswe/bounswe2017group10/wiki/Meeting-4)  
+* [Meeting 5 (10.03.17)](https://github.com/bounswe/bounswe2017group10/wiki/Meeting-5)  
+* [Meeting 6 (17.03.17)](https://github.com/bounswe/bounswe2017group10/wiki/Meeting-6)  
+* [Meeting 7 (24.03.17)](https://github.com/bounswe/bounswe2017group10/wiki/Meeting-7) 
