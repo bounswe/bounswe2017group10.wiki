@@ -10,18 +10,13 @@ Lounge at Computer Engineering Boğaziçi University, March 24th 17:00-18:00
 * Eray Sezgin
 * Yiğit Özkavcı
 
-# Use Case Diagram
-* Add annotations and comments by user
-* Remove extension points.
+# Agenda
+* Use case diagrams were discussed.
+* Adding annotations and comments by user functionalities were discussed.
+* Sequence diagrams were discussed.
 
-# Sequence Diagram
-* Typical lines for returns
-* Revise completely, remove user array
-* DBM will be used for database
-* All above will be instances
 
-# Revise class diagram
-
-# Project description
-* There will be link and description which redirects to wiki page and the master wiki
+# Action Points
+* There will be link and description which redirects to wiki page and the master wiki by monday evening.
+* Extension points will be removed by Yiğit by monday evening.
 
