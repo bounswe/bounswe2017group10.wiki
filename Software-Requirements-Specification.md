@@ -35,7 +35,7 @@
     * **2.1.2. Sign-Up**
       * **2.1.2.1** The system shall support registering via Facebook and e-mail. 
       * **2.1.2.2** The system shall ask for e-mail address, valid password and username for the users registered via e-mail. 
-      * **2.1.2.3** The system shall be able to support entering username for the users registered via Facebook accout for the ones who don’t want to use Facebook username. 
+      * **2.1.2.3** The system shall be able to support entering username for the users registered via Facebook account for the ones who don’t want to use Facebook username. 
     * **2.1.3. Log-in**
       * **2.1.3.1.** If the user who registered via e-mail enters password which matches with the e-mail address, the system shall log user in. 
       * **2.1.3.2.** If the user who registered via Facebook, the system shall log user in directly. 
