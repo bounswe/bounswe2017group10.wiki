@@ -1,6 +1,6 @@
 Welcome to the bounswe2017group10 wiki! You can find information about our work in this page.
 
-# A Cultural Heritage Crowdsourcing Platform
+# Atlas: A Cultural Heritage Crowdsourcing Platform
 
 This is an online crowd-sourced cultural heritage platform project. The online platform intends to preserve the physical and nonphysical cultural heritage elements by means of its users' contributions through the platform's web page and mobile application.
 
