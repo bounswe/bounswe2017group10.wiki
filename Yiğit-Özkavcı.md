@@ -1,6 +1,6 @@
-I am Yiğit, I am currently studying Computer Engineering as a junior student in Boğaziçi University. I have over 3 years of experience with Web Development, database systems and front-end technologies.
+I am Yiğit, I am currently studying Computer Engineering as a senior student in Boğaziçi University. I have over 4 years of experience with Web Development, distributed and database systems.
 
-I am currently interested in functional programming and reinforcement learning with neural networks.
+I am currently interested in functional programming, category theory and lambda calculus.
 
 ## Contact Info
 [Facebook](https://www.facebook.com/yigitozkavci)
