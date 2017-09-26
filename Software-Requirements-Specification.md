@@ -67,7 +67,13 @@
     * **2.2.1. Front-End Development**
       * **2.2.1.1. Android Application**
         * **2.2.1.1.1.** Android application shall be aware and make use of user's location
-         * **2.2.1.1.3.** Facebook Login should be available for users, and necessary information should be retrieved from Facebook [Facebook Login Android](https://developers.facebook.com/docs/facebook-login/android)
+        * **2.2.1.1.2.** Facebook Login should be available for users, and necessary information should be retrieved from Facebook [Facebook Login Android](https://developers.facebook.com/docs/facebook-login/android)
+        * **2.2.1.1.3.** Android application shall conform to the official [Android Best Practices](https://developer.android.com/guide/practices/index.html) guidelines.
+        * **2.2.1.1.4.** Android application shall be lightweight and shall not consume battery power unnecessarily.
+          * **2.2.1.1.4.1.** Android application shall not perform any background tasks.
+          * **2.2.1.1.4.2.** Android application shall not do any expensive computation that can be done on the server.
+        * **2.2.1.1.5.** Android application shall be downloadable on at least **95%** of the Android devices that are active on Google Play Store.
+        * **2.2.1.1.6.** Android application shall provide all of its functionality not requiring internet connection when the device is not connected to the internet.
       * **2.2.1.2. Web Application**
           * **2.2.1.2.1.** Web application shall be aware and make use of user's location
           * **2.2.1.2.2.** Facebook Login should be available for users, and necessary information should be retrieved from Facebook [Facebook Login Web](https://developers.facebook.com/docs/facebook-login/web)
