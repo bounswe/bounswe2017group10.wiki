@@ -163,3 +163,40 @@ Search is the most fundamental feature in the system. It basically lets user per
 - If annotation is added to a media item, it's associated with the specific region of that media item.
 - If annotation is added to the description, it's associated with a specific string inside this description.
 
+***
+
+**Android Download Heritage Item**
+---
+**Actor(s):** Guest, registered or moderator users.
+
+**Goal:** Save heritage items for offline viewing.
+
+**Preconditions**
+- User device is connected to the internet.
+
+**Steps**
+- **1.** From the navigation bar, user clicks to "Explore" button.
+- **2.** User selects a cultural heritage item s/he wants to save for later.
+- **3.** User clicks "Download" button to save the item for offline viewing.
+
+**Postconditions**
+- Cultural heritage item is saved to user's device.
+
+***
+
+**Android View Downloaded Heritage Item**
+---
+**Actor(s):** Guest, registered or moderator users.
+
+**Goal:** View previously downloaded heritage item offline.
+
+**Preconditions**
+- User device is not connected to the internet.
+
+**Steps**
+- **1.** From the navigation bar, user clicks to "Downloaded Items" button.
+- **2.** User selects a cultural heritage item s/he wants to view.
+
+**Postconditions**
+- Cultural heritage item is shown to the user.
+
