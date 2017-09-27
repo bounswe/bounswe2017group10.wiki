@@ -28,18 +28,19 @@ BM Lounge, September 27th 17:00-17:35
 # Action Points
 
 * The group will divide into 3 teams as follows:
--Backend
+
+- Backend
 Yiğit Özkavcı
 Kutay Candan
 Muhammed Nursoy
 Sait Talha Nişancı
 
--Mobile
+- Mobile
 Eşref Özdemir
 Ramazan Kani Türkmen
 Muhammed Taha Sürmeli
 
--Frontend
+- Frontend
 Ali Kaan
 Emirhan
 Aykut
