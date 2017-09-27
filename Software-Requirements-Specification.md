@@ -62,7 +62,9 @@
       * **2.1.7.1.** Recommendations on users feed
         * **2.1.7.1.1** System shall generate recommendations based on users former visited items.  
       * **2.1.7.2.** Recommendations on Heritage Item's page
-        * **2.1.7.2.1** System shall give recommendations on a Cultural Heritage Item's page according to its tags. 
+        * **2.1.7.2.1** System shall give recommendations on a Cultural Heritage Item's page according to its tags.
+    * **2.1.8. Android Application**
+      * **2.1.8.1.** Android application shall allow users to download cultural heritage items for offline viewing.
   * **2.2. Non-Functional Requirements**
     * **2.2.1. Front-End Development**
       * **2.2.1.1. Android Application**
