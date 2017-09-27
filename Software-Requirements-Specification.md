@@ -18,45 +18,45 @@
       * **1.4.2.** Registered users shall be able to view items, add new items, comment on and upload media items.
       
     * **1.5. User Contribution** 
-      * **1.5.1.** Users shall be able to search for Cultural Heritage Items.  
-      * **1.5.2.** Users shall be able to comment on Cultural Heritage Items and Media Items.  
-      * **1.5.3.** Users shall be able to comment on comments.  
-      * **1.5.4.** Users shall be able to upload media items.  
-      * **1.5.5.** Users shall be able to create Cultural Heritage Items.  
-      * **1.5.6.** Users shall be able to report Cultural Heritage Items, media items, comments and annotations.   
+      * **1.5.1.** Users shall be able to comment on Cultural Heritage Items and Media Items.  
+      * **1.5.2.** Users shall be able to comment on comments.  
+      * **1.5.3.** Users shall be able to upload media items.  
+      * **1.5.4.** Users shall be able to create Cultural Heritage Items.  
+      * **1.5.5.** Users shall be able to report Cultural Heritage Items, media items, comments and annotations.   
 
 * **2. System Requirements**
   * **2.1. Functional Requirements** 
     * **2.1.1. User Interface**
-      * **2.1.1.1.** It shall be in English. It doesn’t have to give service in any other language. 
-      * **2.1.1.2.** It shall be able to accept the inputs consist of latin characters which is represented in ASCII table. The characters which don’t exist in ASCII table shall not be accepted. 
+      * **2.1.1.1.** It shall be in English. It does not have to give service in any other language. 
+      * **2.1.1.2.** It shall be able to accept the inputs consisting of latin characters which is represented in ASCII table. The characters which do not exist in ASCII table shall not be accepted. 
       * **2.1.1.3.** It shall be able to be opened via Chrome and Firefox web browsers. The other browsers will not be in consideration. 
-      * **2.1.1.4.** System shall allow to update their personal information including user’s password. 
+      * **2.1.1.4.** System shall allow to update user's personal information including their password. 
     * **2.1.2. Sign-Up**
       * **2.1.2.1** The system shall support registering via Facebook and e-mail. 
-      * **2.1.2.2** The system shall ask for e-mail address, valid password and username for the users registered via e-mail. 
-      * **2.1.2.3** The system shall be able to support entering username for the users registered via Facebook account for the ones who don’t want to use Facebook username. 
+      * **2.1.2.2** The system shall ask for a valid e-mail address, a valid password and a valid username for the users registered via e-mail. 
+      * **2.1.2.3** The system shall be able to support entering username for the users registered via Facebook account for the ones who do not want to use Facebook username. 
     * **2.1.3. Log-in**
       * **2.1.3.1.** If the user who registered via e-mail enters password which matches with the e-mail address, the system shall log user in. 
-      * **2.1.3.2.** If the user who registered via Facebook, the system shall log user in directly. 
+      * **2.1.3.2.** If a user registers via Facebook, the system shall log user in directly. 
       * **2.1.3.3.** System shall not display log-in page until user logs out, if the user logged in by using the same machine. 
     * **2.1.4. Search**
-      * **2.1.4.1.** System shall support autocomplete feature. 
-      * **2.1.4.2.** System shall allow registered and guest user to search according to labels, users and cultural heritage item’s name and location. 
+      * **2.1.4.1.** Users shall be able to search for Cultural Heritage Items.  
+      * **2.1.4.2.** System shall support autocomplete feature. 
+      * **2.1.4.3.** System shall allow registered and guest users to search according to labels, users and cultural heritage item’s name and location. 
     * **2.1.5. Cultural Heritage Item**
       * **2.1.5.1.** System shall define separate permissions for all items, namely, cultural heritage items, media items, annotations and comments. 
-      * **2.1.5.2.** System shall allow user to add comment to each item separetely such as adding comment to cultural heritage item, adding comments to media items and adding comments to annotations.
+      * **2.1.5.2.** System shall allow users to add comments to each item separately such as adding comments to cultural heritage items, adding comments to media items and adding comments to annotations.
       * **2.1.5.3.** System shall determine the hierarchy of items, cultural heritage items, media items, annotations and comments respectively.
-      * **2.1.5.4.** System shall allow guest user to view available cultural heritage item, its media items, its annotations and its comments.
+      * **2.1.5.4.** System shall allow guest users to view available cultural heritage items, its media items, its annotations and its comments.
       * **2.1.5.5.** System shall allow registered users to view and add cultural heritage item, media items, annotations and comments.  
       * **2.1.5.6.** System shall allow registered users to report cultural heritage items.
     * **2.1.6. Annotations**
-      * **2.1.6.1.** System shall allow to add annotations on the media item. 
+      * **2.1.6.1.** System shall allow to add annotations on media items. 
       * **2.1.6.2.** System shall allow to add multiple annotations on the same area of the media item. 
       * **2.1.6.3.** System shall support only text input as annotations. 
-      * **2.1.6.4.** System shall allow add link in the text of the annotation to give another media item as reference. 
-      * **2.1.6.5.** System shall allow user to add comment to annotations.
-      * **2.1.6.6.** System shall allow registered user to see the comments about these annotations if user clicks the annotation located on the media item.
+      * **2.1.6.4.** System shall allow add link in the text of an annotation to give another media item as a reference. 
+      * **2.1.6.5.** System shall allow user to add comments to annotations.
+      * **2.1.6.6.** System shall allow registered users to see the comments about these annotations if user clicks the annotation located on the media item.
       * **2.1.6.7.** System shall allow users to report inappropriate annotations.  
     * **2.1.7. Recommendations**
       * **2.1.7.1.** Recommendations on users feed
