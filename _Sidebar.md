@@ -12,6 +12,7 @@
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2017group10/wiki/Sequence-Diagrams) 
 * [Project Plan](https://github.com/bounswe/bounswe2017group10/wiki/Project-Plan)  
 * [Project Acceptance Tests](https://github.com/bounswe/bounswe2017group10/wiki/Project-Acceptance-Test)
+* [Linux Environment Setup for Back-end Development](https://github.com/bounswe/bounswe2017group10/wiki/Linux-Backend-Setup)
 
 ## Specifications  
 * [How To Create An Issue](https://github.com/bounswe/bounswe2017group10/wiki/How-To-Create-An-Issue)  
