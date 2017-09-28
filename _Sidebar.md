@@ -44,3 +44,4 @@
 * [Ali Kaan Gündüz (Communicator)](https://github.com/bounswe/bounswe2017group10/wiki/Ali-Kaan-G%C3%BCnd%C3%BCz)  
 * [Eşref Özdemir](https://github.com/bounswe/bounswe2017group10/wiki/E%C5%9Fref-%C3%96zdemir) 
 * [Kutay Candan](https://github.com/bounswe/bounswe2017group10/wiki/Kutay-Candan) 
+* [Muhammed Taha Sürmeli](https://github.com/bounswe/bounswe2017group10/wiki/Muhammed-Taha-S%C3%BCrmeli)
