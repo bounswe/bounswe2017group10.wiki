@@ -41,4 +41,5 @@
 * [Okay Demir](https://github.com/bounswe/bounswe2017group10/wiki/Okay-Demir)  
 * [Eray Sezgin](https://github.com/bounswe/bounswe2017group10/wiki/Eray-Sezgin)  
 * [Ali Kaan Gündüz (Communicator)](https://github.com/bounswe/bounswe2017group10/wiki/Ali-Kaan-G%C3%BCnd%C3%BCz)  
-* [Eşref Özdemir](https://github.com/bounswe/bounswe2017group10/wiki/E%C5%9Fref-%C3%96zdemir)  
+* [Eşref Özdemir](https://github.com/bounswe/bounswe2017group10/wiki/E%C5%9Fref-%C3%96zdemir) 
+* [Kutay Candan](https://github.com/bounswe/bounswe2017group10/wiki/Kutay-Candan) 
