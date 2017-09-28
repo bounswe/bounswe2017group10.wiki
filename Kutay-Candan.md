@@ -5,4 +5,5 @@ I enjoy while searching innovative ideas about Computer Science. I mostly spend 
 
  # Contact #
 You can easily contact me with sending e-mail. kutay.candan@gmail.com
+
 And this is my [github](https://github.com/kutaycandan).
