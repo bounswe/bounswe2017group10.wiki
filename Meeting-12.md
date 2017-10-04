@@ -12,7 +12,7 @@ BM Garden, 16:15-17:00
 * Sait Talha Nişancı
 * Ramazan Kani Türkmen
 * Emirhan Karagül
-*Yiğit Özkavcı
+* Yiğit Özkavcı
 
 # Agenda
 
@@ -20,23 +20,24 @@ BM Garden, 16:15-17:00
 
 # Action Points
 
-*Revised Recommendations
-Added new features in Requirements
-Assigned to Eşref and Sait Talha
+* Revised Recommendations
+* Added new features in Requirements
+  * Assigned to Eşref and Sait Talha
 
-*Remake mockups in near final form.
-Assigned to Ali Kaan
+* Remake mockups in near final form.
+  * Assigned to Ali Kaan
 
-*Install framework and libraries
-Database work
-Assigned to Emirhan
+* Install framework and libraries
+* Database work
+  * Assigned to Emirhan
 
-*Frond end authentication
-Assigned to Yiğit
+* Frond end authentication
+  * Assigned to Yiğit
 
-*Revise Milestones
-Assigned to Ramazan
+* Revise Milestones
+  * Assigned to Ramazan
 
+* Android login/sign-up activity and authentication
+  * Assigned to Android team.
 
-
-*Tell me if anything is missing -Ali Kaan
+* Tell me if anything is missing -Ali Kaan
