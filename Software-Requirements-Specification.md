@@ -1,66 +1,73 @@
-
 * **1. User Requirements** 
-    * **1.1. Sign-up** 
-      * **1.1.1.** User should have two signup options  
-        * **1.1.1.1.** Facebook login shall be available for registering and shall access necessary profile data.  
-        * **1.1.1.2.** Sign-up form shall be available for users that are going to register without Facebook login.  
-      * **1.1.2.** Users shall choose a unique and valid username while registering(Optional for facebook).
-      * **1.1.3.** Non-Facebook users shall choose a valid password for login.  
-    * **1.2. Log-in** 
-      * **1.2.1.** Facebook registered users shall login via Facebook.
-      * **1.2.2.** Non-Facebook users shall login with their usernames or e-mails and passwords.  
-    * **1.3. User Profile** 
-      * **1.3.1.** Users shall be able to update their personal information. 
-      * **1.3.2.** Users shall be able to choose their interest for different type of items.
-      * **1.3.3.** Users should be able to invite their friends via e-mail, whatsapp and facebook.
-    * **1.4. User Types**
-      * **1.4.1.** Unregistered users shall only be able to view items. 
-      * **1.4.2.** Registered users shall be able to view items, add new items, comment on and upload media items.    
-    * **1.5. User Contribution** 
-      * **1.5.1.** Users shall be able to comment on Cultural Heritage Items and Media Items.  
-      * **1.5.2.** Users shall be able to comment on comments.  
-      * **1.5.3.** Users shall be able to upload media items.  
-      * **1.5.4.** Users shall be able to create Cultural Heritage Items.  
-      * **1.5.5.** Users shall be able to report Cultural Heritage Items, media items, comments and annotations.
-    * **1.6. Content** 
-      * **1.6.1. Feed**
-        * **1.6.1.1** Users shall be able to view the popular and recommended items on their feed.
-      * **1.6.2. Recommendation**
-        * **1.6.2.1** Users shall be able to get recommendations on their search, visit, like and comment history.
+
+    * **1.1. User Interface** 
+      * **1.1.1.** Users shall be able to update their personal information including their password. 
+    * **1.2. Sign-up** 
+      * **1.2.1.** User should have two signup options  
+        * **1.2.1.1.** Facebook login shall be available for registering and shall access necessary profile data.  
+        * **1.2.1.2.** Sign-up form shall be available for users that are going to register without Facebook login.  
+      * **1.2.2.** Users shall choose a unique and valid username while registering(Optional for facebook).
+      * **1.2.3.** Non-Facebook users shall choose a valid password for login.  
+    * **1.3. Log-in** 
+      * **1.3.1.** Facebook registered users shall be able to login via Facebook.
+      * **1.3.2.** Non-Facebook users shall be able to login with their usernames or e-mails and passwords.  
+    * **1.4. User Profile** 
+      * **1.4.1.** Users shall be able to update their personal information. 
+      * **1.4.2.** Users shall be able to choose their interest for different type of items.
+      * **1.4.3.** Users should be able to invite their friends via e-mail, whatsapp and facebook.
+    * **1.5. User Types**
+      * **1.5.1.** Unregistered users shall only be able to view items. 
+      * **1.5.2.** Registered users shall be able to view items, add new items, comment on and upload media items.    
+    * **1.6. User Contribution** 
+      * **1.6.1.** Users shall be able to comment on Cultural Heritage Items and Media Items.  
+      * **1.6.2.** Users shall be able to comment on comments.  
+      * **1.6.3.** Users shall be able to upload media items.  
+      * **1.6.4.** Users shall be able to create Cultural Heritage Items.  
+      * **1.6.5.** Users shall be able to report Cultural Heritage Items, media items, comments and annotations.
+    * **1.7. Content** 
+      * **1.7.1. Feed**
+        * **1.7.1.1** Users shall be able to view the popular and recommended items on their feed.
+      * **1.7.2. Recommendation**
+        * **1.7.2.1** Users shall be able to get recommendations on their search, visit, like and comment history.
+	* **1.8. Search**
+      * **1.8.1.** Users shall be able to search for Cultural Heritage Items.  
+      * **1.8.2.** Registered and guest users shall be able to search according to labels and cultural heritage item’s name and location. 
+	* **1.9. Cultural Heritage Item**
+      * **1.9.1.** Users shall be able to add comments to each item separately such as adding comments to cultural heritage items, adding comments to media items and adding comments to annotations.
+      * **1.9.2.** Guest users shall be able to view available cultural heritage items, its media items, and its annotations and its comments.
+      * **1.9.3.** Registered users shall be able to view and add cultural heritage items, media items, annotations and comments.  
+      * **1.9.4.** Registered users shall be able to report cultural heritage items.
+	* **1.10. Annotations**
+      * **1.10.1.** Registered users shall be able to add annotations on media items. 
+      * **1.10.2.** Registered users shall be able to add multiple annotations on the same area of the media item. 
+      * **1.10.3.** Registered users shall be able to add references to other media items in text annotations. 
+      * **1.10.4.** Registered users shall be able to add comments to annotations.
+      * **1.10.5.** Registered users shall be able to view annotation comments when they click to the annotation.
+      * **1.10.6.** Registered users shall be able to report inappropriate annotations.  
+
+***
 
 * **2. System Requirements**
+
   * **2.1. Functional Requirements** 
     * **2.1.1. User Interface**
       * **2.1.1.1.** It shall be in English. It does not have to give service in any other language. 
       * **2.1.1.2.** It shall be able to accept the inputs consisting of latin characters which is represented in ASCII table. The characters which do not exist in ASCII table shall not be accepted. 
       * **2.1.1.3.** It shall be able to be opened via Chrome and Firefox web browsers. The other browsers will not be in consideration. 
-      * **2.1.1.4.** Users shall be able to update their personal information including their password. 
     * **2.1.2. Sign-Up**
       * **2.1.2.1** The system shall support registering via Facebook and e-mail. 
       * **2.1.2.2** The system shall ask for a valid e-mail address, a valid password and a valid username for the users registered via e-mail. 
       * **2.1.2.3** The system shall be able to support entering username for the users registered via Facebook account for the ones who do not want to use Facebook username. 
     * **2.1.3. Log-in**
-      * **2.1.3.1.** If the user who registered via e-mail enters password which matches with the e-mail address, the system shall log user in. 
-      * **2.1.3.2.** If a user registers via Facebook, the system shall log user in directly. 
-      * **2.1.3.3.** System shall not display log-in page until user logs out, if the user logged in by using the same machine. 
+      * **2.1.3.1.** If a user who is registered via e-mail enters his/her password that matches with his/her e-mail address, the system shall log the user in. 
+      * **2.1.3.2.** If a user registers via Facebook, the system shall log the user in directly. 
+      * **2.1.3.3.** System shall not display log-in page on a machine the user has already logged in until the user logs out. 
     * **2.1.4. Search**
-      * **2.1.4.1.** Users shall be able to search for Cultural Heritage Items.  
-      * **2.1.4.2.** System shall support autocomplete feature. 
-      * **2.1.4.3.**  Registered and guest users shall be able to search according to labels and cultural heritage item’s name and location. 
+      * **2.1.4.1.** System shall support autocomplete feature. 
     * **2.1.5. Cultural Heritage Item**
-      * **2.1.5.1.** Users shall be able to add comments to each item separately such as adding comments to cultural heritage items, adding comments to media items and adding comments to annotations.
-      * **2.1.5.2.** System shall determine the hierarchy of items, cultural heritage items, media items, annotations and comments respectively.
-      * **2.1.5.3.** Guest users shall be able to view available cultural heritage items, its media items, and its annotations and its comments.
-      * **2.1.5.4.** Registered users shall be able to view and add cultural heritage items, media items, annotations and comments.  
-      * **2.1.5.5.** Registered users shall be able to report cultural heritage items.
+      * **2.1.5.1.** System shall determine the hierarchy of items, cultural heritage items, media items, annotations and comments respectively.
     * **2.1.6. Annotations**
-      * **2.1.6.1.** Registered users shall be able to add annotations on media items. 
-      * **2.1.6.2.** Registered users shall be able to add multiple annotations on the same area of the media item. 
-      * **2.1.6.3.** System shall support only text input as annotations. 
-      * **2.1.6.4.** Registered users shall be able to add references to other media items in text annotations. 
-      * **2.1.6.5.** Registered users shall be able to add comments to annotations.
-      * **2.1.6.6.** Registered users shall be able to view annotation comments when they click to the annotation.
-      * **2.1.6.7.** Registered users shall be able to report inappropriate annotations.  
+      * **2.1.6.1.** System shall support only text input as annotations. 
     * **2.1.7. Recommendations**
       * **2.1.7.1.** Recommendations on users feed
         * **2.1.7.1.1** System shall generate recommendations based on the user's former visited items.
@@ -70,6 +77,7 @@
         * **2.1.7.2.1** System shall give recommendations on a Cultural Heritage Item's page according to its tags.
     * **2.1.8. Android Application**
       * **2.1.8.1.** Android application shall allow users to download cultural heritage items for offline viewing.
+
   * **2.2. Non-Functional Requirements**
     * **2.2.1. Front-End Development**
       * **2.2.1.1. Android Application**
@@ -108,6 +116,8 @@
       * **2.2.2.7. Reliability**
         * **2.2.2.7.1.** System's test coverage should be over 96.0% all the time.
         * **2.2.2.7.2.** Unit, integration and behaviour tests shall be written to ensure reliability.  
+
+***
 
 # Glossary
 * **Cultural Heritage Item:**  Items that represent real Cultural Heritage Items, that have labels, descriptions, annotations, location and media items linked to it.
