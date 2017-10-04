@@ -30,8 +30,6 @@
 * [Meeting 10](https://github.com/bounswe/bounswe2017group10/wiki/Meeting-10)
 * [Meeting 11](https://github.com/bounswe/bounswe2017group10/wiki/Meeting-11)
 
-
-
 ## Group Members  
 * [Ramazan Kani Türkmen](https://github.com/bounswe/bounswe2017group10/wiki/Ramazan-Kani-T%C3%BCrkmen)  
 * [Yiğit Özkavcı](https://github.com/bounswe/bounswe2017group10/wiki/Yi%C4%9Fit-%C3%96zkavc%C4%B1)  
@@ -45,3 +43,9 @@
 * [Eşref Özdemir](https://github.com/bounswe/bounswe2017group10/wiki/E%C5%9Fref-%C3%96zdemir) 
 * [Kutay Candan](https://github.com/bounswe/bounswe2017group10/wiki/Kutay-Candan) 
 * [Muhammed Taha Sürmeli](https://github.com/bounswe/bounswe2017group10/wiki/Muhammed-Taha-S%C3%BCrmeli)
+
+## Licenses of Used Open-Source Softwares
+* [Python 3.6](https://docs.python.org/3/license.html#psf-license-agreement-for-python-release)
+* [Django](https://github.com/django/django/blob/master/LICENSE)
+* [Node](https://github.com/nodejs/node/blob/master/LICENSE)
+* [React (MIT)](https://github.com/facebook/react/blob/master/LICENSE)
