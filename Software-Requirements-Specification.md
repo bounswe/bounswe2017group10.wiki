@@ -15,14 +15,18 @@
       * **1.3.3.** Users should be able to invite their friends via e-mail, whatsapp and facebook.
     * **1.4. User Types**
       * **1.4.1.** Unregistered users shall only be able to view items. 
-      * **1.4.2.** Registered users shall be able to view items, add new items, comment on and upload media items.
-      
+      * **1.4.2.** Registered users shall be able to view items, add new items, comment on and upload media items.    
     * **1.5. User Contribution** 
       * **1.5.1.** Users shall be able to comment on Cultural Heritage Items and Media Items.  
       * **1.5.2.** Users shall be able to comment on comments.  
       * **1.5.3.** Users shall be able to upload media items.  
       * **1.5.4.** Users shall be able to create Cultural Heritage Items.  
-      * **1.5.5.** Users shall be able to report Cultural Heritage Items, media items, comments and annotations.   
+      * **1.5.5.** Users shall be able to report Cultural Heritage Items, media items, comments and annotations.
+    * **1.6. Content** 
+      * **1.6.1. Feed**
+        * **1.6.1.1** Users shall be able to view the popular and recommended items on their feed.
+      * **1.6.2. Recommendation**
+        * **1.6.2.1** Users shall be able to get recommendations on their search, visit, like and comment history.
 
 * **2. System Requirements**
   * **2.1. Functional Requirements** 
@@ -30,7 +34,7 @@
       * **2.1.1.1.** It shall be in English. It does not have to give service in any other language. 
       * **2.1.1.2.** It shall be able to accept the inputs consisting of latin characters which is represented in ASCII table. The characters which do not exist in ASCII table shall not be accepted. 
       * **2.1.1.3.** It shall be able to be opened via Chrome and Firefox web browsers. The other browsers will not be in consideration. 
-      * **2.1.1.4.** System shall allow to update user's personal information including their password. 
+      * **2.1.1.4.** Users shall be able to update their personal information including their password. 
     * **2.1.2. Sign-Up**
       * **2.1.2.1** The system shall support registering via Facebook and e-mail. 
       * **2.1.2.2** The system shall ask for a valid e-mail address, a valid password and a valid username for the users registered via e-mail. 
@@ -42,25 +46,26 @@
     * **2.1.4. Search**
       * **2.1.4.1.** Users shall be able to search for Cultural Heritage Items.  
       * **2.1.4.2.** System shall support autocomplete feature. 
-      * **2.1.4.3.** System shall allow registered and guest users to search according to labels, users and cultural heritage item’s name and location. 
+      * **2.1.4.3.**  Registered and guest users shall be able to search according to labels and cultural heritage item’s name and location. 
     * **2.1.5. Cultural Heritage Item**
-      * **2.1.5.1.** System shall define separate permissions for all items, namely, cultural heritage items, media items, annotations and comments. 
-      * **2.1.5.2.** System shall allow users to add comments to each item separately such as adding comments to cultural heritage items, adding comments to media items and adding comments to annotations.
-      * **2.1.5.3.** System shall determine the hierarchy of items, cultural heritage items, media items, annotations and comments respectively.
-      * **2.1.5.4.** System shall allow guest users to view available cultural heritage items, its media items, its annotations and its comments.
-      * **2.1.5.5.** System shall allow registered users to view and add cultural heritage item, media items, annotations and comments.  
-      * **2.1.5.6.** System shall allow registered users to report cultural heritage items.
+      * **2.1.5.1.** Users shall be able to add comments to each item separately such as adding comments to cultural heritage items, adding comments to media items and adding comments to annotations.
+      * **2.1.5.2.** System shall determine the hierarchy of items, cultural heritage items, media items, annotations and comments respectively.
+      * **2.1.5.3.** Guest users shall be able to view available cultural heritage items, its media items, and its annotations and its comments.
+      * **2.1.5.4.** Registered users shall be able to view and add cultural heritage items, media items, annotations and comments.  
+      * **2.1.5.5.** Registered users shall be able to report cultural heritage items.
     * **2.1.6. Annotations**
-      * **2.1.6.1.** System shall allow to add annotations on media items. 
-      * **2.1.6.2.** System shall allow to add multiple annotations on the same area of the media item. 
+      * **2.1.6.1.** Registered users shall be able to add annotations on media items. 
+      * **2.1.6.2.** Registered users shall be able to add multiple annotations on the same area of the media item. 
       * **2.1.6.3.** System shall support only text input as annotations. 
-      * **2.1.6.4.** System shall allow add link in the text of an annotation to give another media item as a reference. 
-      * **2.1.6.5.** System shall allow user to add comments to annotations.
-      * **2.1.6.6.** System shall allow registered users to see the comments about these annotations if user clicks the annotation located on the media item.
-      * **2.1.6.7.** System shall allow users to report inappropriate annotations.  
+      * **2.1.6.4.** Registered users shall be able to add references to other media items in text annotations. 
+      * **2.1.6.5.** Registered users shall be able to add comments to annotations.
+      * **2.1.6.6.** Registered users shall be able to view annotation comments when they click to the annotation.
+      * **2.1.6.7.** Registered users shall be able to report inappropriate annotations.  
     * **2.1.7. Recommendations**
       * **2.1.7.1.** Recommendations on users feed
-        * **2.1.7.1.1** System shall generate recommendations based on users former visited items.  
+        * **2.1.7.1.1** System shall generate recommendations based on the user's former visited items.
+        * **2.1.7.1.2** System shall generate recommendations based on the user's and similar users' liked items. 
+        * **2.1.7.1.2** System shall generate recommendations based on the user's and similar users' commented items. 
       * **2.1.7.2.** Recommendations on Heritage Item's page
         * **2.1.7.2.1** System shall give recommendations on a Cultural Heritage Item's page according to its tags.
     * **2.1.8. Android Application**
@@ -109,6 +114,7 @@
 * **Annotation:**  Notes and informative comments linked to a cultural heritage item.
 * **Registered User:** Users that are able to view and upload and comment on contents, also able to add annotations.  
 * **Guest User:**  Non-registered users, who can only view items.  
+* **Similar Users:** Users who have the similar interests.
 * **Permission:**  Right to view or edit items.
 * **Media Item:** Items that contain either a video, an image or an audio about a Cultural Heritage Item.
 * **Valid Password:** Password that contains at least one capital letter, one number and 7 characters.
