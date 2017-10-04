@@ -36,3 +36,7 @@ Assigned to Yiğit
 
 *Revise Milestones
 Assigned to Ramazan
+
+
+
+*Tell me if anything is missing -Ali Kaan
