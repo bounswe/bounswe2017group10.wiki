@@ -44,6 +44,7 @@
 * [Eşref Özdemir](https://github.com/bounswe/bounswe2017group10/wiki/E%C5%9Fref-%C3%96zdemir) 
 * [Kutay Candan](https://github.com/bounswe/bounswe2017group10/wiki/Kutay-Candan) 
 * [Muhammed Taha Sürmeli](https://github.com/bounswe/bounswe2017group10/wiki/Muhammed-Taha-S%C3%BCrmeli)
+* [Muhammed Nursoy](https://github.com/bounswe/bounswe2017group10/wiki/Muhammed-Nursoy)
 
 ## Licenses of Used Open-Source Softwares
 * [Python 3.6](https://docs.python.org/3/license.html#psf-license-agreement-for-python-release)
