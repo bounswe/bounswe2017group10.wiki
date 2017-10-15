@@ -1,0 +1,2 @@
+This is Talha, I am a senior student at Bogazici University. I am interested in algorithms. I enjoy learning new things. You can see my hackerrank account : 
+[https://www.hackerrank.com/heisenberg302](https://www.hackerrank.com/heisenberg302)
