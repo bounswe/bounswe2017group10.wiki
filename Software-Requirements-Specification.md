@@ -89,6 +89,7 @@
           * **2.2.1.1.4.2.** Android application shall not do any expensive computation that can be done on the server.
         * **2.2.1.1.5.** Android application shall be downloadable on at least **95%** of the Android devices that are active on Google Play Store.
         * **2.2.1.1.6.** Android application shall provide all of its functionality not requiring internet connection when the device is not connected to the internet.
+        * **2.2.1.1.7.** Android application shall automatically log a user in following a successful sign up for a better user experience.
       * **2.2.1.2. Web Application**
           * **2.2.1.2.1.** Web application shall be aware and make use of user's location
           * **2.2.1.2.2.** Facebook Login should be available for users, and necessary information should be retrieved from Facebook [Facebook Login Web](https://developers.facebook.com/docs/facebook-login/web)
