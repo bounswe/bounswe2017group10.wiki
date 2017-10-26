@@ -30,3 +30,5 @@ You have two ways of installing Django if you are running Linux.
 ***
   
 ###  Step 3
+
+  Fetch the backend directory from our repo and start developing.
