@@ -56,4 +56,4 @@
 * [React (MIT)](https://github.com/facebook/react/blob/master/LICENSE)
 
 ## Milestones  
-* [Milestone1](http://docdro.id/F18Kx84)  
+* [Milestone1](http://docdro.id/J6ME3WN)  
