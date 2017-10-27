@@ -54,3 +54,6 @@
 * [Django](https://github.com/django/django/blob/master/LICENSE)
 * [Node](https://github.com/nodejs/node/blob/master/LICENSE)
 * [React (MIT)](https://github.com/facebook/react/blob/master/LICENSE)
+
+## Milestones  
+* [Milestone1](http://docdro.id/F18Kx84)  
