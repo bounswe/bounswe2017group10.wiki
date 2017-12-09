@@ -29,6 +29,9 @@
         * **1.7.1.1** Users shall be able to view the popular and recommended items on their feed.
       * **1.7.2. Recommendation**
         * **1.7.2.1** Users shall be able to get recommendations on their search, visit, like and comment history.
+      * **1.7.3. Nearby items**
+        * **1.7.2.1** Users shall be able to view items that is close to them.
+
 	* **1.8. Search**
       * **1.8.1.** Users shall be able to search for Cultural Heritage Items.  
       * **1.8.2.** Registered and guest users shall be able to search according to labels and cultural heritage item’s name and location. 
