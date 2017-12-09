@@ -75,6 +75,9 @@
         * **2.1.7.1.2** System shall generate recommendations based on the user's and similar users' commented items. 
       * **2.1.7.2.** Recommendations on Heritage Item's page
         * **2.1.7.2.1** System shall give recommendations on a Cultural Heritage Item's page according to its tags.
+        * **2.1.7.2.2** System shall give recommendations according to its hidden tags that extracted via NLP.
+        * **2.1.7.2.3** System shall give recommendations according to its location and time information (These are not  string based similarities. System should give recommendations that close to the item in terms of both location and time.)
+        * **2.1.7.2.4** System shall give recommendations according to its other string based attributions such as title, description.
     * **2.1.8. Android Application**
       * **2.1.8.1.** Android application shall allow users to download cultural heritage items for offline viewing.
 
