@@ -57,4 +57,4 @@
 
 ## Milestones  
 * [Milestone1](https://www.scribd.com/document/363933125/Atlas-Milestone-1)  
-* [Milestone2](https://drive.google.com/file/d/1SMvMyzcazNRhrqzO7N0kcBJtL4kEQlsX/view?usp=sharing)  
+* [Milestone2](https://drive.google.com/file/d/1NfYhiwvQneYKKHArjaXOnBQF_d7ASR3h/view?usp=sharing)  
