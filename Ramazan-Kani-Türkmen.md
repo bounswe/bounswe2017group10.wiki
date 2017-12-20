@@ -1,6 +1,6 @@
 ## About Me
 
-My name is Ramazan Kani Türkmen. I am a student studying Computer Enginnering at Boğaziçi University. 
+My name is Ramazan Kani Türkmen. I am a Computer Enginnering student at Boğaziçi University. 
 I am interested in embedded systems.
 
 ## Programming Skills
