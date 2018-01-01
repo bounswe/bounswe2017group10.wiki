@@ -13,6 +13,7 @@
 * [Project Plan](https://github.com/bounswe/bounswe2017group10/wiki/Project-Plan)  
 * [Project Acceptance Tests](https://github.com/bounswe/bounswe2017group10/wiki/Project-Acceptance-Test)
 * [Linux Environment Setup for Back-end Development](https://github.com/bounswe/bounswe2017group10/wiki/Linux-Backend-Environment-Setup)
+* [Project Acceptance Test Results](https://github.com/bounswe/bounswe2017group10/wiki/User-Acceptance-Test-Results)
 
 ## Specifications  
 * [How To Create An Issue](https://github.com/bounswe/bounswe2017group10/wiki/How-To-Create-An-Issue)  
