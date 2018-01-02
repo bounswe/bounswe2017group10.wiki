@@ -58,5 +58,6 @@
 * [React (MIT)](https://github.com/facebook/react/blob/master/LICENSE)
 
 ## Milestones  
-* [Milestone1](https://www.scribd.com/document/363933125/Atlas-Milestone-1)  
-* [Milestone2](https://drive.google.com/file/d/1X3Ovt9uRRhcXeW3HIyrt4QbXzvrarHVc/view?usp=sharing)  
+* [Milestone 1](https://www.scribd.com/document/363933125/Atlas-Milestone-1)  
+* [Milestone 2](https://drive.google.com/file/d/1X3Ovt9uRRhcXeW3HIyrt4QbXzvrarHVc/view?usp=sharing)
+* [Final](https://drive.google.com/file/d/1RxBq_Juehizj7c4gC2MtSx3hseT2hZtg/view?usp=sharing)  
